@@ -1,0 +1,95 @@
+As needed by Regis Leruste,
+We'll see here how to retrieve Meross' plug frame from an Ubuntu OS.
+
+**Quick overview** :
+In this chapter, we'll see how to use the "Man in the middle" (MITM) technic to listen what the cell phone's Meross app send to the plug to start or stop the plug.
+
+**Prerequisite** : 
+- The Meross app is installed on your phone.
+- The plug is fully installed on your private network.
+- Your phone is connected on the same Wifi as the plug.
+
+**3 steps needed** :
+- Define what's the plug IP.
+- Launch a MITM attack
+- Record frames
+
+### Define what's the plug IP
+#### **Firstly** we'll need to know our network parameters.
+On a terminal, launch an `ifconfig`.
+
+if you are on wifi, search for `wlanX` (where X is a number) chapter
+
+if you are on ethernet, search for `enpsXsY` (where X and Y are number)
+or search for `ethX` (where X is a number)
+or .... something else than `wlanX` and `lo` 
+
+On the second line of this chapter you'll see a `inet` and `mask` values.
+**Note them, we'll need it in next step.**
+
+In my example, i've noticed `192.168.1.92` as IP and `255.255.255.0` as mask.
+
+
+#### **Sencondly**, we'll launch a command that scan the network to retrieve you Meross plug IP.
+
+On terminal,
+send the following nmap command (maybe needed to install nmap with a `sudo apt-get install nmap`)<br/>
+`sudo nmap -sn 192.168.1.0/24 | grep "Meross"`
+
+Where `192.168.1.0/24` decomposed as follow : 
+- `192.168.1` is the base of my IP where i've added `.0`
+- `/24`is the transcription of the mask (`255.255.255.0`) into CIDR. see [wiki](https://fr.wikipedia.org/wiki/Sous-r%C3%A9seau) for more explanation
+
+One line must appear, if not, launch this same command without `grep` : `sudo nmap -sn 192.168.1.0/24`<br/>
+Then search for a line where "Meross" appears. In front of this line, you'll see the plug IP (in my example : 192.168.1.33)
+
+
+## Launch a MITM attack
+To do so, we'll need an other app that it's called `Ettercap`<br/>
+`sudo apt-get install ettercap-graphical`
+
+Then launch this app `sudo ettercap` or with your habitual app launcher.
+
+![Unified sniffing](https://www.securitynewspaper.com/snews-up/2018/12/03-4.png)<br/>
+Select Sniff and Unified sniffing.
+
+
+
+![Select Interface network](https://www.securitynewspaper.com/snews-up/2018/12/02-3-1024x576.png)<br/>
+Select your network interface.
+
+
+
+![Scan for hosts](https://www.securitynewspaper.com/snews-up/2018/12/04-3.png)<br/>
+Select the Scan for hosts option
+
+
+
+![Host list](https://www.securitynewspaper.com/snews-up/2018/12/02-4.png)<br/>
+Showing the host list
+
+
+
+![Select Target](https://www.securitynewspaper.com/snews-up/2018/12/05-3-1024x576.png)<br/>
+Select the line where the plug IP appears.
+And don't forget to click `Add to Target 1`
+
+
+
+![Launch Attack](https://www.securitynewspaper.com/snews-up/2018/12/05-4.png)
+![Launch](https://www.securitynewspaper.com/snews-up/2018/12/06-3-1024x576.png)<br/>
+Launch attack
+
+## Record frames
+We'll use tcpdump that maybe need to be installed too `sudo apt-get install tcpdump`<br/>
+
+In a first time, I propose to make a dry run without recording to be sure that we catch frames.<br/>
+In a new terminal, run `sudo tcpdump --nn -A -s 0 dst XXX.XXX.XXX.XXX and port 80`<br/>
+Where `XXX.XXX.XXX.XXX` is your Meross' plug IP.
+
+
+Once you launch this command, take your phone's Meross app, activate and desactivate your plug. You should see lines appearing on your terminal.
+
+This time we'll record the frames by launching `sudo tcpdump --nn -A -s 0 -w yourFileName.pcap dst XXX.XXX.XXX.XXX and port 80`
+
+Now you can do frame inspection as [Mickael explains on his wiki](https://github.com/isosel/meross-mkr1010/wiki/%232-How-to-complete-the-project-from-zero).

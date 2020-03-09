@@ -1,4 +1,4 @@
-As needed by A3C association,
+As needed by A3C Presqu'île association,
 We'll see here how to retrieve Meross' plug frame from an Ubuntu OS.
 
 **Quick overview** :

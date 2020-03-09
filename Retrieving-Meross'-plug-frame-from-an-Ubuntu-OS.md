@@ -48,7 +48,12 @@ Then search for a line where "Meross" appears. In front of this line, you'll see
 To do so, we'll need an other app that it's called `Ettercap`<br/>
 `sudo apt-get install ettercap-graphical`
 
-Then launch this app with your habitual app launcher. (search for `ettercap`)
+Then launch this app with your habitual app launcher.<br/>
+![search for applications](https://zupimages.net/viewer.php?id=20/11/a9c4.png)
+
+and then search for search for `ettercap`<br/>
+![search](https://zupimages.net/viewer.php?id=20/11/g6dp.png)
+
 
 ![Unified sniffing](https://www.securitynewspaper.com/snews-up/2018/12/03-4.png)<br/>
 Select Sniff and Unified sniffing.

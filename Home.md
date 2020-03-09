@@ -1,5 +1,5 @@
 
-## This project aims to meet the needs of Régis Leruste in his project "Quiet Cook".
+## This project aims to meet the needs of A3C association in its project "SCS" (Smart Cooking System).
 
 ### Important links below :
 

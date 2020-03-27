@@ -23,8 +23,8 @@ We can read this informations as this :
 - Chapters : Here we see 2 chapters : One titled **enp0s3** and an other titled **lo**, this is what we call the "Interface name"
 - Lan Informations : `inet`, `netmask`, `broadcast`, so on...
 
-`inet` is your IP address on this Interface/Network.
-`netmask` is a representation of the range of IP allowed on this Interface/Network.
+`inet` is your IP address on this Interface/Network.<br/>
+`netmask` is a representation of the range of IP allowed on this Interface/Network.<br/>
 `broadcast` is the IP of the "controller" of the Interface/Network.
 
 

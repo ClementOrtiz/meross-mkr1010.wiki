@@ -17,7 +17,7 @@ In this chapter, we'll see how to use the "Man in the middle" (MITM) technic to 
 ### Define what's the plug IP
 #### **Firstly** we'll need to know our network parameters.
 On a terminal, launch an `ifconfig`.<br/>
-![ifconfig command](https://ibb.co/M17tL3L)
+![ifconfig command](https://i.ibb.co/c8QZd7d/ifconfig.png)
 
 if you are on wifi, search for `wlanX` (where X is a number) chapter
 

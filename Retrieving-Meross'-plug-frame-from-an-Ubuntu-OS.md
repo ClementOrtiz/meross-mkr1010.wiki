@@ -14,7 +14,7 @@ In this chapter, we'll see how to use the "Man in the middle" (MITM) technic to 
 - Launch a MITM attack
 - Record frames
 
--------------------------------
+_________________________________________
 ### Define what's the plug IP
 #### **Firstly** we'll need to know our network parameters.
 On a terminal, launch an `ifconfig`.<br/>
@@ -38,11 +38,11 @@ or .... something else than `wlanX` and `lo`
 On the second line of this chapter you'll see a `inet` and `mask` values.<br/>
 **Note them, we'll need it in next step.**
 
-In my example, i've noticed `192.168.1.13` as IP and `255.255.255.0` as mask.
+_In this example, i've noticed `192.168.1.13` as IP and `255.255.255.0` as mask._
 
 if you are on wifi, search for `wlanX` (where X is a number) chapter.
-
-`ifconfig's cheat :`
+-----------------------------------
+`ifconfig's cheat :`<br/>
 `To find the right interface, keep in mind just the first letter of each chapter.` <br/>
 `Then letter **'e'** is for **ethernet**`<br/>
 `letter **'w'** is for **Wifi**`<br/>

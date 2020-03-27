@@ -63,8 +63,10 @@ Where `192.168.1.0/24` decomposed as follow :
 _Reminder : the mask represent the range of IP allowed in the network._
 
 ![nmapGrep](https://i.ibb.co/3RvrHXF/nmapGrep.png)<br/>
-One line must appear, if not, launch this same command without `grep` : `sudo nmap -sn 192.168.1.0/24`<br/>
-Then search for a line where "Meross" appears. In front of this line, you'll see the plug IP (in my example : 192.168.1.33)
+One line must appear, <br/>
+if not, launch this same command without `grep` : `sudo nmap -sn 192.168.1.0/24`<br/>
+![nmapSolo](https://i.ibb.co/7K55CF4/nmapSolo.png)
+Then search for a line where "Meross" appears. In front of this line, you'll see the plug IP (in my example : 192.168.1.11)
 
 
 ## Launch a MITM attack

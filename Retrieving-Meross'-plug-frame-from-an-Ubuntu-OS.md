@@ -78,10 +78,11 @@ Quick overview of MITM (Man In The Middle) attack :<br/>
 > As we see in this figure, the green computer (called A) is connected directly to the box. It's the `Original connection`<br/>
 If a new computer enter in the network (called B), it'll connect directly too.<br/> 
 So in this configuration, computer B can only heard it's own conversation with the box and "broadcasted" messages".<br/>
-`Broadcasted messages `are messages that are send to everyone on the network. They're frequently used when a computer enter in a network as "Hello everyone, I'm new to this network and i'd like an ip address?! Who is the DHCP server please?!"<br/>
+
+> `Broadcasted messages `are messages that are send to everyone on the network. They're frequently used when a computer enter in a network as "Hello everyone, I'm new to this network and i'd like an ip address?! Who is the DHCP server please?!"<br/>
 An other service is used in this way **called ARP**. It means this message "Hello everyone! Juste remember that my physical addresse (MAC) is XX:XX:XX:XX and I'm at IP : XXX.XXX.XXX.XXX/ If someone what to talk to me... I feel alone..."<br/>
 
-This is this message that we'll used to hack the box and the victim.<br/>
+> This is this message that we'll used to hack the box and the victim.<br/>
 
 The computer B that, we have talk before, will send ARP query to computer A, tailling that HE is the box. As this, the computer A will send it's browsing informations to the box that it's in fact computer B<br/>
 Computer B just need to send this query to the box and wait for response.<br/>

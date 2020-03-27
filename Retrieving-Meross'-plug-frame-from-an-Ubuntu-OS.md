@@ -28,7 +28,7 @@ We can read this informations as this :
 `broadcast` is the IP of the "controller" of the Interface/Network.
 
 
-In this example, I don't have Wifi connection, but only ethernet.
+In this example, I don't have Wifi connection, but only ethernet and loopback interface.
 
 if you are on ethernet, search for `enpsXsY` (where X and Y are number)
 or search for `ethX` (where X is a number)
@@ -47,7 +47,7 @@ if you are on wifi, search for `wlanX` (where X is a number) chapter.
 `letter **'w'** is for **Wifi**`<br/>
 `and letter **'l'** is for **loopback**`<br/>
 
-
+------------------------------------------------------------------------------------------------
 #### **Sencondly**, we'll launch a command that scan the network to retrieve you Meross plug IP.
 
 On terminal,

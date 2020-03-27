@@ -75,7 +75,7 @@ _Note your plug's IP!_
 ## Launch a MITM attack
 Quick overview of MITM (Man In The Middle) attack :<br/>
 ![MITMAtck](https://i.ibb.co/VT4Tr0B/man-in-the-middle-attack.png)
-As we see in this figure, the green computer (called A) is connected directly to the box. It's the `Original connection`<br/>
+> As we see in this figure, the green computer (called A) is connected directly to the box. It's the `Original connection`<br/>
 If a new computer enter in the network (called B), it'll connect directly too.<br/> 
 So in this configuration, computer B can only heard it's own conversation with the box and "broadcasted" messages".<br/>
 `Broadcasted messages `are messages that are send to everyone on the network. They're frequently used when a computer enter in a network as "Hello everyone, I'm new to this network and i'd like an ip address?! Who is the DHCP server please?!"<br/>
@@ -91,6 +91,7 @@ So the MITM attack also send ARP messages to the box saying that HE is the compu
 
 As this, computer B can heard all the conversation of computer A whitout interrupted's service.
 
+--------------------------------------
 
 To do so, we'll need an other app that it's called `Ettercap`<br/>
 `sudo apt-get install ettercap-graphical`

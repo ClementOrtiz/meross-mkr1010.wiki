@@ -62,6 +62,7 @@ Where `192.168.1.0/24` decomposed as follow :
 - `/24`is the transcription of the mask (`255.255.255.0` that we have retrieve in **First Step**) into CIDR. see [wiki](https://fr.wikipedia.org/wiki/Sous-r%C3%A9seau) for more explanation.
 _Reminder : the mask represent the range of IP allowed in the network._
 
+![nmapGrep](https://i.ibb.co/3RvrHXF/nmapGrep.png)<br/>
 One line must appear, if not, launch this same command without `grep` : `sudo nmap -sn 192.168.1.0/24`<br/>
 Then search for a line where "Meross" appears. In front of this line, you'll see the plug IP (in my example : 192.168.1.33)
 

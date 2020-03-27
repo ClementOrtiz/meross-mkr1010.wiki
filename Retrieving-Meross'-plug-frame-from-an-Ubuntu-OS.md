@@ -19,7 +19,16 @@ In this chapter, we'll see how to use the "Man in the middle" (MITM) technic to 
 On a terminal, launch an `ifconfig`.<br/>
 ![ifconfig command](https://i.ibb.co/c8QZd7d/ifconfig.png)
 
-if you are on wifi, search for `wlanX` (where X is a number) chapter
+We can read this informations as this :
+- Chapters : Here we see 2 chapters : One titled **enp0s3** and an other titled **lo**, this is what we call the "Interface name"
+- Lan Informations : `inet`, `netmask`, `broadcast`, so on...
+
+`inet` is your IP address on this Interface/Network.
+`netmask` is a representation of the range of IP allowed on this Interface/Network.
+`broadcast` is the IP of the "controller" of the Interface/Network.
+
+
+In this example, I don't have Wifi connection, but only ethernet.
 
 if you are on ethernet, search for `enpsXsY` (where X and Y are number)
 or search for `ethX` (where X is a number)
@@ -28,7 +37,9 @@ or .... something else than `wlanX` and `lo`
 On the second line of this chapter you'll see a `inet` and `mask` values.
 **Note them, we'll need it in next step.**
 
-In my example, i've noticed `192.168.1.92` as IP and `255.255.255.0` as mask.
+In my example, i've noticed `192.168.1.13` as IP and `255.255.255.0` as mask.
+
+if you are on wifi, search for `wlanX` (where X is a number) chapter
 
 
 #### **Sencondly**, we'll launch a command that scan the network to retrieve you Meross plug IP.

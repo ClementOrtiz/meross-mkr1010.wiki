@@ -134,7 +134,7 @@ And don't forget to click `Add to Target 1`
 ![Launch](https://www.securitynewspaper.com/snews-up/2018/12/06-3-1024x576.png)<br/>
 Launch attack
 
-At this point, **computer A** "think" that **box** is at the IP of the **computer B**<br/>
+> At this point, **computer A** "think" that **box** is at the IP of the **computer B**<br/>
 And **Box** "think" that **computer A** is at IP of the **computer B**
 
 ## Record frames
@@ -143,11 +143,14 @@ We'll use tcpdump that maybe need to be installed too `sudo apt-get install tcpd
 In a first time, I propose to make a dry run without recording to be sure that we catch frames.<br/>
 In a new terminal, run `sudo tcpdump --nn -A -s 0 dst XXX.XXX.XXX.XXX and port 80`<br/>
 Where `XXX.XXX.XXX.XXX` is your Meross' plug IP.
+![tdsf](https://i.ibb.co/BZPtTW6/tcp-Dump-Sans-Fichier.png)<br/>
+Then hit `CTRL+C`to end the capture.
 
 
 Once you launch this command, take your phone's Meross app, activate and desactivate your plug. You should see lines appearing on your terminal.
 
 This time we'll record the frames by launching `sudo tcpdump --nn -A -s 0 -w yourFileName.pcap dst XXX.XXX.XXX.XXX and port 80`
+![tcf](https://i.ibb.co/F01qvCF/tcp-Dump-Avec-Fichier.png)
 
 Now you can do frame inspection as [Mickael explains on his wiki](https://github.com/isosel/meross-mkr1010/wiki/%232-How-to-complete-the-project-from-zero).
 

@@ -29,7 +29,7 @@ We can read this informations as this :
 `broadcast` is the IP of the "controller" of the Interface/Network.
 
 
-In this example, I don't have Wifi connection, but only ethernet and loopback interface.
+_In this example, I don't have Wifi connection, but only ethernet and loopback interface._
 
 if you are on ethernet, search for `enpsXsY` (where X and Y are number)
 or search for `ethX` (where X is a number)

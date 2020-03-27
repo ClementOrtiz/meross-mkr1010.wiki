@@ -14,6 +14,7 @@ In this chapter, we'll see how to use the "Man in the middle" (MITM) technic to 
 - Launch a MITM attack
 - Record frames
 
+-------------------------------
 ### Define what's the plug IP
 #### **Firstly** we'll need to know our network parameters.
 On a terminal, launch an `ifconfig`.<br/>

@@ -68,7 +68,8 @@ if not, launch this same command without `grep` : `sudo nmap -sn 192.168.1.0/24`
 ![nmapSolo](https://i.ibb.co/7K55CF4/nmapSolo.png)
 Then search for a line where "Meross" appears. In front of this line, you'll see the plug IP (in my example : 192.168.1.11)
 
-
+----------------------------------------------
+-----------------------------------------------
 ## Launch a MITM attack
 To do so, we'll need an other app that it's called `Ettercap`<br/>
 `sudo apt-get install ettercap-graphical`

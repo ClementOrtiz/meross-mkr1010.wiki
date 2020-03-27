@@ -42,6 +42,7 @@ On the second line of this chapter you'll see a `inet` and `mask` values.<br/>
 _In this example, i've noticed `192.168.1.13` as IP and `255.255.255.0` as mask._
 
 if you are on wifi, search for `wlanX` (where X is a number) chapter.
+
 -----------------------------------
 `ifconfig's cheat :`<br/>
 `To find the right interface, keep in mind just the first letter of each chapter.` <br/>
@@ -57,8 +58,9 @@ send the following nmap command (maybe needed to install nmap with a `sudo apt-g
 `sudo nmap -sn 192.168.1.0/24 | grep "Meross"`
 
 Where `192.168.1.0/24` decomposed as follow : 
-- `192.168.1` is the base of my IP where i've added `.0`
-- `/24`is the transcription of the mask (`255.255.255.0`) into CIDR. see [wiki](https://fr.wikipedia.org/wiki/Sous-r%C3%A9seau) for more explanation
+- `192.168.1` is the base of my IP that we have retrieve in **First Step**, where i've added `.0`
+- `/24`is the transcription of the mask (`255.255.255.0` that we have retrieve in **First Step**) into CIDR. see [wiki](https://fr.wikipedia.org/wiki/Sous-r%C3%A9seau) for more explanation.
+_Reminder : the mask represent the range of IP allowed in the network._
 
 One line must appear, if not, launch this same command without `grep` : `sudo nmap -sn 192.168.1.0/24`<br/>
 Then search for a line where "Meross" appears. In front of this line, you'll see the plug IP (in my example : 192.168.1.33)

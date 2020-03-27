@@ -134,8 +134,8 @@ And don't forget to click `Add to Target 1`
 ![Launch](https://www.securitynewspaper.com/snews-up/2018/12/06-3-1024x576.png)<br/>
 Launch attack
 
-> At this point, **computer A** "think" that **box** is at the IP of the **computer B**<br/>
-And **Box** "think" that **computer A** is at IP of the **computer B**
+> At this point, **computer A** "thinks" that **Box** is at the IP of the **computer B**<br/>
+And **Box** "thinks" that **computer A** is at IP of the **computer B**
 
 ## Record frames
 We'll use tcpdump that maybe need to be installed too `sudo apt-get install tcpdump`<br/>

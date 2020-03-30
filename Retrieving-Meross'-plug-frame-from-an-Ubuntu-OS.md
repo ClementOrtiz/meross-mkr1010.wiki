@@ -44,11 +44,11 @@ _In this example, i've noticed `192.168.1.13` as IP and `255.255.255.0` as mask.
 if you are on wifi, search for `wlanX` (where X is a number) chapter.
 
 -----------------------------------
-`ifconfig's cheat :`<br/>
-`To find the right interface, keep in mind just the first letter of each chapter.` <br/>
-`Then letter **'e'** is for **ethernet**`<br/>
-`letter **'w'** is for **Wifi**`<br/>
-`and letter **'l'** is for **loopback**`<br/>
+ifconfig's cheat :<br/>
+To find the right interface, keep in mind just the first letter of each chapter. <br/>
+Then letter **'e'** is for **ethernet**<br/>
+letter **'w'** is for **Wifi**<br/>
+and letter **'l'** is for **loopback**<br/>
 
 ------------------------------------------------------------------------------------------------
 #### **Sencondly**, we'll launch a command that scan the network to retrieve you Meross plug IP.

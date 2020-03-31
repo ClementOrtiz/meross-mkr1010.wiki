@@ -176,13 +176,19 @@ Now we have recorded frames in the given file, we can do frame inspection!
 Search for your recorded file and open it with your favorite text editor.
 
 Firstly, search for the word "messageId" (it's a keyword in Meross' message).
-Your cursor will be positionned at the line that contains the text that we'd like to retrieve.
+Your cursor will be positionned at the line that contains the text that we'd like to retrieve.<br/>
 ![search](https://zupimages.net/up/20/14/2uby.png)
 
 Copy this line to a new fresh text file, you would have something like this : <br/>
-(I've formatted it with an [online formatter](https://jsonformatter.curiousconcept.com/) )
+(I've formatted it with an [online formatter](https://jsonformatter.curiousconcept.com/) to be more readable)<br/>
 ![frame](https://zupimages.net/up/20/14/bqd5.png)
 
+Now we just have to copy this elements in Arduino sources.<br/>
+Actually it's on lines 74 to 76.<br/>
+![CodeLines](https://zupimages.net/up/20/14/4nph.png)<br/>
+
+And we'll copy the data like this : <br/>
+![copy](https://zupimages.net/up/20/14/tku5.png)
 
 ## Sources : 
 

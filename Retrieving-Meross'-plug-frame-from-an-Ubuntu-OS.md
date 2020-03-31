@@ -76,16 +76,16 @@ _Note your plug's IP!_
 
 ![MITMAtck](https://i.ibb.co/VT4Tr0B/man-in-the-middle-attack.png)
 
-Quick overview of MITM (Man In The Middle) attack in our environment:<br/>
+### Quick overview of MITM (Man In The Middle) attack in our environment:<br/>
 ![prisepc](https://zupimages.net/up/20/14/1sef.png)<br/>
 > As we see in this figure, Meross plug is connected directly to the box. It's the `Original connection`<br/>
 If a new computer enter in the network (called B), it'll connect directly too.<br/> 
 
 > There is 2 ways that the Meross app connect to the plug<br/>
-* By the internet, this way, the message to switch ON or OFF the plug is encrypted and can't be read.
-![TelInternet](https://zupimages.net/up/20/14/n4qr.png)
+> * By the internet, this way, the message to switch ON or OFF the plug is encrypted and can't be read.<br/>
+![TelInternet](https://zupimages.net/up/20/14/n4qr.png)<br/>
 
-> * By the local network, this way the message is sent directly to the plug and is not encrypted and can be read.
+> * By the local network, this way the message is sent directly to the plug and is not encrypted and can be read.<br/>
 ![TelLan](https://zupimages.net/up/20/14/kyed.png)
 
 
@@ -93,9 +93,9 @@ If a new computer enter in the network (called B), it'll connect directly too.<b
 An other service is used in this way **called ARP**. It means this message "Hello everyone! Juste remember that my physical addresse (MAC) is XX:XX:XX:XX and I'm at IP : XXX.XXX.XXX.XXX/ If someone what to talk to me... I feel alone..."<br/>
 This is this message that we'll use to hack the box and the Meross' plug.<br/>
 
-What's going on during MITM attack?<br/>
+### What's going on during MITM attack?<br/>
 **The computer** will **send ARP** query to **Meross' plug**, tailling that **HE is the box**. As this, when someone search for plug's IP, it's the computer's IP that will be retrieve.<br/>
-And so on with the Box, as this when plug will search to respond to the box, it's the computer's IP that will be retrieve.
+And so on with the Box, as this when plug will search to respond to the box, it's the computer's IP that will be retrieve.<br/>
 ![ARP](https://zupimages.net/up/20/14/8qcx.png)
 
 Then when the Meross' app on phone send a switch command to the plug :
@@ -107,8 +107,9 @@ Then when the Meross' app on phone send a switch command to the plug :
 - Computer does an action (recording frame) and relay this frame to the real Box's IP
 - Box relay to Meross' app
 
-In this schema, the response is not visible to keep it readable.
+In this schema, the response is not visible to keep it readable.<br/>
 ![mitm](https://zupimages.net/up/20/14/l8xx.png) 
+
 --------------------------------------
 
 To do so, we'll need an other app that it's called `Ettercap`<br/>

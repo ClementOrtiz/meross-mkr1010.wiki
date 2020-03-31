@@ -179,6 +179,11 @@ Firstly, search for the word "messageId" (it's a keyword in Meross' message).
 Your cursor will be positionned at the line that contains the text that we'd like to retrieve.
 ![search](https://zupimages.net/up/20/14/2uby.png)
 
+Copy this line to a new fresh text file, you would have something like this : <br/>
+(I've formatted it with an [online formatter](https://jsonformatter.curiousconcept.com/) )
+![frame](https://zupimages.net/up/20/14/bqd5.png)
+
+
 ## Sources : 
 
 [securitynewspaper.com/2018/12/14/monitor-traffic-using-mitm-man-in-the-middle-attack/](securitynewspaper.com/2018/12/14/monitor-traffic-using-mitm-man-in-the-middle-attack/)

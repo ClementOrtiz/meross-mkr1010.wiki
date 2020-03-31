@@ -122,13 +122,13 @@ and then search for search for `ettercap`<br/>
 ![search](https://zupimages.net/up/20/11/g6dp.png)
 
 
-![Unified sniffing](https://www.securitynewspaper.com/snews-up/2018/12/03-4.png)<br/>
+![Unified sniffing](https://zupimages.net/up/20/14/fzwf.png)<br/>
 Select Sniff and Unified sniffing.
 
 
 
 ![Select Interface network](https://www.securitynewspaper.com/snews-up/2018/12/02-3-1024x576.png)<br/>
-Select your network interface.
+Select your network interface. Maybe it's not `eth0`. It's like `enpXsX` for ethernet or `wlanX` for wifi.
 
 
 
@@ -159,7 +159,7 @@ And **Box** "thinks" that **computer A** is at IP of the **computer B**
 We'll use tcpdump that maybe need to be installed too `sudo apt-get install tcpdump`<br/>
 
 In a first time, I propose to make a dry run without recording to be sure that we catch frames.<br/>
-In a new terminal, run `sudo tcpdump --nn -A -s 0 dst XXX.XXX.XXX.XXX and port 80`<br/>
+In a new terminal, run `sudo tcpdump -nn -A -s 0 dst XXX.XXX.XXX.XXX and port 80`<br/>
 Where `XXX.XXX.XXX.XXX` is your Meross' plug IP.
 ![tdsf](https://i.ibb.co/BZPtTW6/tcp-Dump-Sans-Fichier.png)<br/>
 Then hit `CTRL+C`to end the capture.
@@ -167,7 +167,7 @@ Then hit `CTRL+C`to end the capture.
 
 Once you launch this command, take your phone's Meross app, activate and desactivate your plug. You should see lines appearing on your terminal.
 
-This time we'll record the frames by launching `sudo tcpdump --nn -A -s 0 -w yourFileName.pcap dst XXX.XXX.XXX.XXX and port 80`
+This time we'll record the frames by launching `sudo tcpdump -nn -A -s 0 -w yourFileName.pcap dst XXX.XXX.XXX.XXX and port 80`
 ![tcf](https://i.ibb.co/F01qvCF/tcp-Dump-Avec-Fichier.png)
 
 Now you can do frame inspection as [Mickael explains on his wiki](https://github.com/isosel/meross-mkr1010/wiki/%232-How-to-complete-the-project-from-zero).

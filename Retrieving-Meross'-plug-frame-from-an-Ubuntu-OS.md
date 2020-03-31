@@ -73,25 +73,42 @@ _Note your plug's IP!_
 ----------------------------------------------
 -----------------------------------------------
 ## Launch a MITM attack
-Quick overview of MITM (Man In The Middle) attack :<br/>
+
 ![MITMAtck](https://i.ibb.co/VT4Tr0B/man-in-the-middle-attack.png)
-> As we see in this figure, the green computer (called A) is connected directly to the box. It's the `Original connection`<br/>
+
+Quick overview of MITM (Man In The Middle) attack in our environment:<br/>
+![prisepc](https://zupimages.net/up/20/14/1sef.png)<br/>
+> As we see in this figure, Meross plug is connected directly to the box. It's the `Original connection`<br/>
 If a new computer enter in the network (called B), it'll connect directly too.<br/> 
-So in this configuration, computer B can only heard it's own conversation with the box and "broadcasted" messages".<br/>
 
-> `Broadcasted messages `are messages that are send to everyone on the network. They're frequently used when a computer enter in a network as "Hello everyone, I'm new to this network and i'd like an ip address?! Who is the DHCP server please?!"<br/>
+> There is 2 ways that the Meross app connect to the plug<br/>
+* By the internet, this way, the message to switch ON or OFF the plug is encrypted and can't be read.
+![TelInternet](https://zupimages.net/up/20/14/n4qr.png)
+
+> * By the local network, this way the message is sent directly to the plug and is not encrypted and can be read.
+![TelLan](https://zupimages.net/up/20/14/kyed.png)
+
+
+> Hint : `Broadcasted messages `are messages that are send to everyone on the network. They're frequently used when a computer enter in a network as "Hello everyone, I'm new to this network and i'd like an ip address?! Who is the DHCP server please?!"<br/>
 An other service is used in this way **called ARP**. It means this message "Hello everyone! Juste remember that my physical addresse (MAC) is XX:XX:XX:XX and I'm at IP : XXX.XXX.XXX.XXX/ If someone what to talk to me... I feel alone..."<br/>
+This is this message that we'll use to hack the box and the Meross' plug.<br/>
 
-> This is this message that we'll used to hack the box and the victim (computer A).<br/>
+What's going on during MITM attack?<br/>
+**The computer** will **send ARP** query to **Meross' plug**, tailling that **HE is the box**. As this, when someone search for plug's IP, it's the computer's IP that will be retrieve.<br/>
+And so on with the Box, as this when plug will search to respond to the box, it's the computer's IP that will be retrieve.
+![ARP](https://zupimages.net/up/20/14/8qcx.png)
 
-**The computer B** that, we have talk before, will **send ARP** query to **computer A**, tailling that **HE is the box**. As this, the computer A will send it's browsing informations to the box that it's in fact computer B<br/>
-**Computer B** just need to **relay this query to the box** and wait for response.<br/>
+Then when the Meross' app on phone send a switch command to the plug :
+- Frame goes to box
+- The box search for Meross' plug IP : Computer's one is given
+- Computer does an action (recording frame) and relay this frame to the real Plug's IP
+- Plug compute incoming data and build it's response
+- The Plug search for the Box's IP : Computer's one is given
+- Computer does an action (recording frame) and relay this frame to the real Box's IP
+- Box relay to Meross' app
 
-Then when the box has retrieve the browsing informations. It'll send it directly to the Computer A... And Computer B will not know the response that has been received.<br/>
-So the MITM attack also send **ARP messages** to **the box** saying that **HE(computer B)** is the **computer A** and received the response. Then he just has to **relay to computer A**...
-
-As this, computer B can heard all the conversation of computer A whithout interrupted service.
-
+In this schema, the response is not visible to keep it readable.
+![mitm](https://zupimages.net/up/20/14/l8xx.png) 
 --------------------------------------
 
 To do so, we'll need an other app that it's called `Ettercap`<br/>

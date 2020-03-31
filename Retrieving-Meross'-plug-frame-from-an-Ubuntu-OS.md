@@ -170,7 +170,14 @@ Once you launch this command, take your phone's Meross app, activate and desacti
 This time we'll record the frames by launching `sudo tcpdump -nn -A -s 0 -w yourFileName.pcap dst XXX.XXX.XXX.XXX and port 80`
 ![tcf](https://i.ibb.co/F01qvCF/tcp-Dump-Avec-Fichier.png)
 
-Now you can do frame inspection as [Mickael explains on his wiki](https://github.com/isosel/meross-mkr1010/wiki/%232-How-to-complete-the-project-from-zero).
+Now we have recorded frames in the given file, we can do frame inspection!
+
+## Frames inspection
+Search for your recorded file and open it with your favorite text editor.
+
+Firstly, search for the word "messageId" (it's a keyword in Meross' message).
+Your cursor will be positionned at the line that contains the text that we'd like to retrieve.
+![search](https://zupimages.net/up/20/14/2uby.png)
 
 ## Sources : 
 

@@ -44,7 +44,7 @@ _In this example, i've noticed `192.168.1.13` as IP and `255.255.255.0` as mask.
 if you are on wifi, search for `wlanX` (where X is a number) chapter.
 
 -----------------------------------
-ifconfig's cheat :<br/>
+`ifconfig`'s cheat :<br/>
 To find the right interface, keep in mind just the first letter of each chapter. <br/>
 Then letter **'e'** is for **ethernet**<br/>
 letter **'w'** is for **Wifi**<br/>
@@ -65,7 +65,7 @@ _Reminder : the mask represent the range of IP allowed in the network._
 ![nmapGrep](https://i.ibb.co/3RvrHXF/nmapGrep.png)<br/>
 One line must appear, <br/>
 if not, launch this same command without `grep` : `sudo nmap -sn 192.168.1.0/24`<br/>
-![nmapSolo](https://i.ibb.co/7K55CF4/nmapSolo.png)
+![nmapSolo](https://i.ibb.co/7K55CF4/nmapSolo.png)<br/>
 Then search for a line where "Meross" appears. In front of this line, you'll see the plug IP (in my example : 192.168.1.11)
 
 _Note your plug's IP!_

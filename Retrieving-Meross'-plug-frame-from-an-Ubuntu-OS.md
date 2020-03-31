@@ -94,11 +94,11 @@ An other service is used in this way **called ARP**. It means this message "Hell
 This is this message that we'll use to hack the box and the Meross' plug.<br/>
 
 ### What's going on during MITM attack?<br/>
-**The computer** will **send ARP** query to **Meross' plug**, tailling that **HE is the box**. As this, when someone search for plug's IP, it's the computer's IP that will be retrieve.<br/>
-And so on with the Box, as this when plug will search to respond to the box, it's the computer's IP that will be retrieve.<br/>
+**The computer** will **send ARP** query to **Meross' plug**, tailling that **HE is the box**. As this, when plug search for box's IP, it's the computer's IP that will be retrieve.<br/>
+And so on with the Box, as this when box will search to respond to the plug, it's the computer's IP that will be retrieve.<br/>
 ![ARP](https://zupimages.net/up/20/14/8qcx.png)
 
-Then when the Meross' app on phone send a switch command to the plug :
+Chronologically, when the Meross' app on phone send a switch command to the plug :
 - Frame goes to box
 - The box search for Meross' plug IP : Computer's one is given
 - Computer does an action (recording frame) and relay this frame to the real Plug's IP
@@ -107,7 +107,7 @@ Then when the Meross' app on phone send a switch command to the plug :
 - Computer does an action (recording frame) and relay this frame to the real Box's IP
 - Box relay to Meross' app
 
-In this schema, the response is not visible to keep it readable.<br/>
+_In this schema, the response is not visible to keep it more readable._<br/>
 ![mitm](https://zupimages.net/up/20/14/l8xx.png) 
 
 --------------------------------------

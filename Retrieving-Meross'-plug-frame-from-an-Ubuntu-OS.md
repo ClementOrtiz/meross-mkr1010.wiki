@@ -8,7 +8,7 @@ In this chapter, we'll see how to use the "Man in the middle" (MITM) technic to 
 - The Meross app is installed on your phone.
 - The plug is fully installed on your private network.
 - Your phone is connected on the same Wifi as the plug.
-- Your computer is connected on the same network as plug.
+- Your computer is connected on the same network as plug (Wifi or Ethernet).
 
 **3 steps needed** :
 - Define what's the plug IP.

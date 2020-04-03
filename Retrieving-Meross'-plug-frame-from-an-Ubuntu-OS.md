@@ -95,7 +95,7 @@ An other service is used in this way **called ARP**. It means this message "Hell
 This is this message that we'll use to hack the box and the Meross' plug.<br/>
 
 ### What's going on during MITM attack?<br/>
-**The computer** will **send ARP** query to **Meross' plug**, tailling that **HE is the box**. As this, when plug search for box's IP, it's the computer's IP that will be retrieve.<br/>
+**The computer** will **send ARP** query to **Meross' plug**, tailling that **he is the box**. As this, when plug search for box's IP, it's the computer's IP that will be retrieve.<br/>
 And so on with the Box, as this when box will search to respond to the plug, it's the computer's IP that will be retrieve.<br/>
 ![ARP](https://zupimages.net/up/20/14/8qcx.png)
 
@@ -185,6 +185,7 @@ Copy this line to a new fresh text file, you would have something like this : <b
 ![frame](https://zupimages.net/up/20/14/bqd5.png)
 
 Now we just have to copy this elements in Arduino sources.<br/>
+Search for SCS project and open SCS.ino file<br/>
 Actually it's on lines 74 to 76.<br/>
 ![CodeLines](https://zupimages.net/up/20/14/4nph.png)<br/>
 

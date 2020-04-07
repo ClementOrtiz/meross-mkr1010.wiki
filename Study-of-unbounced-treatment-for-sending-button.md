@@ -18,13 +18,13 @@ This may create unwanted ON/OFF capture on Arduino's pin.<br/>
 - Software : waiting when change is detected to avoid bounced signal
 
 ### Hardware Solution
-Following this schema :<br/>
+Following this schema (receiving incoming button signal on pin 0):<br/>
 ![schACondo](https://zupimages.net/up/20/15/00n2.png)<br/>
 
 Adding a capacitor to button's pin will avoid bouncing due to the fact that the capacitor will release it energy when bounce comes.
 
 ### Software solution
- Following this schema :<br/>
+ Following this schema (receiving incoming button signal on pin 0):<br/>
 ![schSCondo](https://zupimages.net/up/20/15/qwk8.png)<br/>
 
 Capacitor is removed.<br/>

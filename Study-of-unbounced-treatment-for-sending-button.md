@@ -1,0 +1,1 @@
+A button is needed to send ON or OFF query to the plug

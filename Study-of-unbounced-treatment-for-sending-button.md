@@ -29,10 +29,10 @@ Adding a capacitor to button's pin will avoid bouncing due to the fact that the 
 
 Capacitor is removed.<br/>
 All the treatment will be on software side.<br/>
-When an incomming front is detected, software doesn't change the logical state of the button and wait till a timer is reach.<br/>
+When an incoming front is detected, software doesn't change the logical state of the button and wait till a timer is reach.<br/>
 When this timer is reach, software confirmed (or not) if the physical state is still changed beware the logical state and change logical state if physical state changement is confirmed.<br/>
 Waiting a few millisecond avoid the software to interpret bounce as ON/OFF commands.
 
 ## Conclusion
-As SCS project need to be as physically as little as possible,<br/>
+As SCS project need to be as physically little as possible,<br/>
 Software solution seems to be the best solution to avoid surcharging PCB with unneeded componant.

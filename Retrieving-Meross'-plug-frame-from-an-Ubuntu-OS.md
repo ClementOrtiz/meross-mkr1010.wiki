@@ -75,10 +75,10 @@ _Note your plug's IP!_
 -----------------------------------------------
 ## Launch a MITM attack
 
-![MITMAtck](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/schemaPcPrise.png?raw=true)
+![MITMAtck](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/man-in-the-middle-attack.png?raw=true)
 
 ### Quick overview of MITM (Man In The Middle) attack in our environment:<br/>
-![prisepc](https://zupimages.net/up/20/14/1sef.png)<br/>
+![prisepc](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/schemaPcPrise.png?raw=true)<br/>
 > As we see in this figure, Meross plug is connected directly to the box. It's the `Original connection`<br/>
 If a new computer enter in the network (called B), it'll connect directly too.<br/> 
 

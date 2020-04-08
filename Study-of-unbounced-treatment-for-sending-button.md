@@ -17,6 +17,8 @@ This may create unwanted ON/OFF capture on Arduino's pin.<br/>
 - Hardware : adding a ligth capacitor (1µF) to button's pin
 - Software : waiting when change is detected to avoid bounced signal
 
+Following schemas are based on official [Official electric schema](https://github.com/AIREL46/SCAO/raw/master/kicad/e-p-wifi-shield/e-p-wifi.png)
+
 ### Hardware Solution
 Following this schema (receiving incoming button signal on pin 0):<br/>
 ![schACondo](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/boutonSchemaAvecCondo.png?raw=true)<br/>

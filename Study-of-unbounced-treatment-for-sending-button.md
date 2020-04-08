@@ -19,19 +19,22 @@ This may create unwanted ON/OFF capture on Arduino's pin.<br/>
 
 ### Hardware Solution
 Following this schema (receiving incoming button signal on pin 0):<br/>
-![schACondo](https://zupimages.net/up/20/15/00n2.png)<br/>
+![schACondo](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/boutonSchemaAvecCondo.png?raw=true)<br/>
 
 Adding a capacitor to button's pin will avoid bouncing due to the fact that the capacitor will release it energy when bounce comes.
 
 ### Software solution
  Following this schema (receiving incoming button signal on pin 0):<br/>
-![schSCondo](https://zupimages.net/up/20/15/qwk8.png)<br/>
+![schSCondo](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/boutonSchemaSansCondo.png?raw=true)<br/>
 
 Capacitor is removed.<br/>
 All the treatment will be on software side.<br/>
 When an incoming front is detected, software doesn't change the logical state of the button and wait till a timer is reach.<br/>
 When this timer is reach, software confirmed (or not) if the physical state is still changed beware the logical state and change logical state if physical state changement is confirmed.<br/>
 Waiting a few millisecond avoid the software to interpret bounce as ON/OFF commands.
+
+
+By empiric testing, i found that a 20ms is enougth for my button, it can be adapt on your button if needed.
 
 ## Conclusion
 As SCS project need to be as physically little as possible,<br/>

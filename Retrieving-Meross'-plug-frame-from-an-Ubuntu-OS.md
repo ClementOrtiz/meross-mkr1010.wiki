@@ -75,7 +75,7 @@ _Note your plug's IP!_
 -----------------------------------------------
 ## Launch a MITM attack
 
-![MITMAtck](https://i.ibb.co/VT4Tr0B/man-in-the-middle-attack.png)
+![MITMAtck](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/schemaPcPrise.png?raw=true)
 
 ### Quick overview of MITM (Man In The Middle) attack in our environment:<br/>
 ![prisepc](https://zupimages.net/up/20/14/1sef.png)<br/>

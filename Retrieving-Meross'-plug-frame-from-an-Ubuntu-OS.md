@@ -187,10 +187,10 @@ Copy this line to a new fresh text file, you would have something like this : <b
 Now we just have to copy this elements in Arduino sources.<br/>
 Search for SCS project and open [SCS.ino](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/src/SCS/SCS.ino) file<br/>
 Actually it's on lines 74 to 76.<br/>
-![CodeLines](https://zupimages.net/up/20/14/4nph.png)<br/>
+![CodeLines](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/CodeLines.png?raw=true)<br/>
 
 And we'll copy the data like this : <br/>
-![copy](https://zupimages.net/up/20/14/tku5.png)
+![copy](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/CopyingValues.png?raw=true)
 
 ## Sources : 
 

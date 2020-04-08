@@ -84,10 +84,10 @@ If a new computer enter in the network (called B), it'll connect directly too.<b
 
 > There is 2 ways that the Meross app connect to the plug<br/>
 > * By the internet, this way, the message to switch ON or OFF the plug is encrypted and can't be read.<br/>
-![TelInternet](https://zupimages.net/up/20/14/n4qr.png)<br/>
+![TelInternet](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SchemaTelInternet.png?raw=true)<br/>
 
 > * By the local network, this way the message is sent directly to the plug and is not encrypted and can be read.<br/>
-![TelLan](https://zupimages.net/up/20/14/kyed.png)
+![TelLan](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SchemaTelLan.png?raw=true)
 
 
 > Hint : `Broadcasted messages `are messages that are send to everyone on the network. They're frequently used when a computer enter in a network as "Hello everyone, I'm new to this network and i'd like an ip address?! Who is the DHCP server please?!"<br/>
@@ -97,7 +97,7 @@ This is this message that we'll use to hack the box and the Meross' plug.<br/>
 ### What's going on during MITM attack?<br/>
 **The computer** will **send ARP** query to **Meross' plug**, tailling that **he is the box**. As this, when plug search for box's IP, it's the computer's IP that will be retrieve.<br/>
 And so on with the Box, as this when box will search to respond to the plug, it's the computer's IP that will be retrieve.<br/>
-![ARP](https://zupimages.net/up/20/14/8qcx.png)
+![ARP](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/MitmAttack.png?raw=true)
 
 Chronologically, when the Meross' app on phone send a switch command to the plug :
 - Frame goes to box
@@ -109,7 +109,7 @@ Chronologically, when the Meross' app on phone send a switch command to the plug
 - Box relay to Meross' app
 
 _In this schema, the response is not visible to keep it more readable._<br/>
-![mitm](https://zupimages.net/up/20/14/l8xx.png) 
+![mitm](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SchemaMitm.png?raw=true) 
 
 --------------------------------------
 ### How to do this?

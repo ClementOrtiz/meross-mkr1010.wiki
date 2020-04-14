@@ -5,6 +5,7 @@ Searching on web does not help me to find the rigth application that allows to r
 
 So the retain solution is to build an application that give us thoses functionnalities.
 
+_____________________________________________________
 # Studying
 ## Used language
 I think I'll prefer Java language for thoses bests reasons :
@@ -19,6 +20,8 @@ I think I'll prefer Java language for thoses bests reasons :
 - Write read and sent datas to a file
 - GUI to manage easyly thoses functionnalities
 
+
+_____________________________________________________
 # Prospecting
 ## GUI framework choice
 I allready know the **Swing framework**.<br/>
@@ -42,6 +45,8 @@ Writing this post, it's a quit overview of available library and I know that we 
 Also for a Java beginner, this functionnality isn't complicated.<br/>
 Java main's framework allowed nativelly to write files. Also exists Apache libraries that give a high level developping this feature.<br/>
 
+
+_____________________________________________________
 # Designing
 ## GUI
 ![maquette](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SerialJournalizer.png?raw=true)<br/>

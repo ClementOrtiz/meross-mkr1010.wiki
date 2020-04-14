@@ -21,13 +21,13 @@ This may create unwanted ON/OFF capture on Arduino's pin.<br/>
 Following schemas are based on [Official electric schema](https://github.com/AIREL46/SCAO/raw/master/kicad/e-p-wifi-shield/e-p-wifi.png)
 
 ### Hardware Solution
-Following this schema (receiving incoming button signal on pin 0):<br/>
+Following this schema (receiving incoming button signal on pin 20):<br/>
 ![schACondo](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/boutonSchemaAvecCondo.png?raw=true)<br/>
 
 Adding a capacitor to button's pin will avoid bouncing due to the fact that the capacitor will release it energy when bounce comes.
 
 ### Software solution
- Following this schema (receiving incoming button signal on pin 0):<br/>
+ Following this schema (receiving incoming button signal on pin 20):<br/>
 ![schSCondo](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/boutonSchemaSansCondo.png?raw=true)<br/>
 
 Capacitor is removed.<br/>

@@ -10,9 +10,17 @@ This Smart Plug needs some prerequisites :
 - Being easy to communicate with Arduino MKR Wifi 1010
 
 
-## SONOFF Plug's
+## SONOFF's Plug
 I have this french youtubers in favorites and fall on a video that talk about hacking this SONOFF module :<br/>
 [https://www.youtube.com/watch?v=3aLcRPbp1As](https://www.youtube.com/watch?v=3aLcRPbp1As)
 
 This plug is based on a ESP 8266 micro-controller. It's largely used in IOT domain today.<br/> 
 This video explains how to firstly flash the ESP 8266 and then explains all connection that you need to make it run and drive it from an outside component.
+
+This SONOFF plug complete all the prerequisite (The one used in video is a 10A, but exists also in 15A).
+- [Amazon](https://www.amazon.com/Sonoff-R2-Energy-Monitoring-Consumption/dp/B07LDWD1BD/ref=sr_1_11?dchild=1&keywords=sonoff+15a&qid=1586866229&sr=8-11)
+- [Official SONOFF site](https://sonoff.tech/product-category/wifi-diy-smart-switches)
+
+To do this "hack" we'll need 
+- some male-pin to solder into the plug : [like this ones](https://www.amazon.fr/ROUHO-2-54Mm-Single-Arduino-Prototype/dp/B07WLKRX1F)
+- a TTL programmer : [like this one](https://www.amazon.fr/AZDelivery-Adaptateur-FT232RL-Arduino-Adapter/dp/B01N9RZK6I/ref=sr_1_4?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=usb+serie+arduino&qid=1579109482&sr=8-4)

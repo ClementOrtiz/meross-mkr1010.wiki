@@ -1,13 +1,22 @@
 The SCS (Smart Cooking System) is design into 2 pieces.
-- The handful that drive,
-- The Smart Plug.
+- The handful
+- The Smart Plug
 
-In this documentation we'll focus on Smart Plug side.
+Today, working with a Meross'plug, we need to :<br/>
+- Fully connect the plug with a smart phone app
+- Install all needed software on a computer
+- launch a sniffing of smartphone/smartplug communication
+- Identify tokens
+- Wrote token's to Arduino MKR Wifi 1010's "ino" code
+- Compile and Upload the code
+
+In this documentation we'll focus on Smart Plug side. And try to find the simpliest way (depending on hardware's plug) to initiate a communication between Smart plug and Arduino.
 
 This Smart Plug needs some prerequisites : 
 - Being at least > 3000W Power
 - Supporting European reglementations
 - Being easy to communicate with Arduino MKR Wifi 1010
+
 
 
 ## SONOFF's Plug
@@ -24,3 +33,6 @@ This SONOFF plug complete all the prerequisite (The one used in video is a 10A, 
 To do this "hack" we'll need 
 - some male-pin to solder into the plug : [like this ones](https://www.amazon.fr/ROUHO-2-54Mm-Single-Arduino-Prototype/dp/B07WLKRX1F)
 - a TTL programmer : [like this one](https://www.amazon.fr/AZDelivery-Adaptateur-FT232RL-Arduino-Adapter/dp/B01N9RZK6I/ref=sr_1_4?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=usb+serie+arduino&qid=1579109482&sr=8-4) that we connect [like this](https://lesfrerespoulain.fr/flasher-son-sonoff/)
+
+When smart plug is ready (as whown in the video), you simply have to send an HTTP request to the plug to make it switch ON or OFF.<br/>
+This HTTP query will be like this : http://ip_of_plug/?on=true

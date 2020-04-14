@@ -9,7 +9,7 @@ Some artifact will be created when physical metal mecanism are near.<br/>
 And it produce a signal like that : <br/>
 ![graphic](https://www.locoduino.org/local/cache-vignettes/L610xH407/rebonds-b9da9.jpg?1548598604)
 <br/>
-picture from "[locoduino](https://www.locoduino.org/spip.php?article74)" where you can find a good french explanation of how to use a push-button.
+Picture from "[locoduino](https://www.locoduino.org/spip.php?article74)" where you can find a good french explanation of how to use a push-button.
 
 This may create unwanted ON/OFF capture on Arduino's pin.<br/>
 

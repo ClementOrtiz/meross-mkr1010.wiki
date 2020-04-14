@@ -36,3 +36,11 @@ To do this "hack" we'll need
 
 When smart plug is ready (as whown in the video), you simply have to send an HTTP request to the plug to make it switch ON or OFF.<br/>
 This HTTP query will be like this : http://ip_of_plug/?on=true
+
+As this, the initialisation's step will be as following :
+- Flash firmware on plug
+- Initialise plug
+
+And that's all!<br/>
+Arduino's ino already has a functionality to detect a plug with it's lan's name.<br/>
+Query no needs token to be sniffed, etc...

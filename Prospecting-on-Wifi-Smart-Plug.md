@@ -23,4 +23,4 @@ This SONOFF plug complete all the prerequisite (The one used in video is a 10A, 
 
 To do this "hack" we'll need 
 - some male-pin to solder into the plug : [like this ones](https://www.amazon.fr/ROUHO-2-54Mm-Single-Arduino-Prototype/dp/B07WLKRX1F)
-- a TTL programmer : [like this one](https://www.amazon.fr/AZDelivery-Adaptateur-FT232RL-Arduino-Adapter/dp/B01N9RZK6I/ref=sr_1_4?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=usb+serie+arduino&qid=1579109482&sr=8-4)
+- a TTL programmer : [like this one](https://www.amazon.fr/AZDelivery-Adaptateur-FT232RL-Arduino-Adapter/dp/B01N9RZK6I/ref=sr_1_4?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=usb+serie+arduino&qid=1579109482&sr=8-4) that we connect [like this](https://lesfrerespoulain.fr/flasher-son-sonoff/)

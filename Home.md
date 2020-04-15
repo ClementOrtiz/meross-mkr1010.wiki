@@ -7,3 +7,4 @@
 - [Retrieving Meross' plug frame from an Ubuntu OS](https://github.com/ClementOrtiz/meross-mkr1010/wiki/Retrieving-Meross'-plug-frame-from-an-Ubuntu-OS)
 - [Study of unbounced treatment for sending button](https://github.com/ClementOrtiz/meross-mkr1010/wiki/Study-of-unbounced-treatment-for-sending-button)
 - [Prospecting on Wifi Smart Plug](https://github.com/ClementOrtiz/meross-mkr1010/wiki/Prospecting-on-Wifi-Smart-Plug)
+- [Journaling Arduino's Serial Port informations](https://github.com/ClementOrtiz/meross-mkr1010/wiki/Journaling-Arduino's-Serial-Port-informations)

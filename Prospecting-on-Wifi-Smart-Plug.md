@@ -49,3 +49,4 @@ Query no needs token to be sniffed, etc...
 ## Interesting links :
 - [How to flash ESP8266 with Arduino IDE](https://www.fais-le-toi-meme.fr/fr/electronique/tutoriel/programmes-arduino-executes-sur-esp8266-arduino-ide)
 - [Official Tasmota git repository](https://github.com/arendst/Tasmota)
+- [Initialising ESP8266](https://tasmota.github.io/docs/Getting-Started/)

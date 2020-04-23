@@ -1,16 +1,16 @@
 ![SCS](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SCS_schematic.png)
 
-Today, working with a Meross'plug, we need to :<br/>
+Today, to work with a Meross'plug, we need to :<br/>
 - Fully connect the plug with a smart phone app
 - Install all needed software on a computer
-- launch a sniffing of smartphone/smartplug communication
+- launch a sniffing of smartphone/e-rupteur's communication
 - Identify tokens
 - Wrote token's to Arduino MKR Wifi 1010's "ino" code
 - Compile and Upload the code
 
-In this documentation we'll focus on Smart Plug side. And try to find the simpliest way (depending on hardware's plug) to initiate a communication between Smart plug and Arduino.
+In this documentation we'll focus on e-rupteur's side. And try to find the simpliest way (depending on hardware's plug) to initiate a communication between e-rupteur and e-poignée.
 
-This Smart Plug needs some prerequisites : 
+This e-rupteur needs some prerequisites : 
 - Being at least > 3000W Power
 - Supporting European reglementations
 - Being easy to communicate with Arduino MKR Wifi 1010
@@ -22,17 +22,18 @@ I have this french youtubers in favorites and fall on a video that talk about ha
 [https://www.youtube.com/watch?v=3aLcRPbp1As](https://www.youtube.com/watch?v=3aLcRPbp1As)
 
 This plug is based on a ESP 8266 micro-controller. It's largely used in IOT domain today.<br/> 
+Here is a good french explaination and tutorial on [what is an ESP8266](https://f-leb.developpez.com/tutoriels/arduino/esp8266/debuter/)<br/>
 This video explains how to firstly flash the ESP 8266 and then explains all connection that you need to make it run and drive it from an outside component.
 
-This SONOFF plug complete all the prerequisite (The one used in video is a 10A, but exists also in 15A).
+This SONOFF plug complete all the prerequisite (The one used in video is a 10A, but exists also in 16A).
 - [Amazon](https://www.amazon.com/Sonoff-R2-Energy-Monitoring-Consumption/dp/B07LDWD1BD/ref=sr_1_11?dchild=1&keywords=sonoff+15a&qid=1586866229&sr=8-11)
 - [Official SONOFF site](https://sonoff.tech/product-category/wifi-diy-smart-switches)
 
 To do this "hack" we'll need 
 - some male-pin to solder into the plug : [like this ones](https://www.amazon.fr/ROUHO-2-54Mm-Single-Arduino-Prototype/dp/B07WLKRX1F)
-- a TTL programmer : [like this one](https://www.amazon.fr/AZDelivery-Adaptateur-FT232RL-Arduino-Adapter/dp/B01N9RZK6I/ref=sr_1_4?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=usb+serie+arduino&qid=1579109482&sr=8-4) that we connect [like this](https://lesfrerespoulain.fr/flasher-son-sonoff/)
+- a FTDI programmer : [like this one](https://www.amazon.fr/AZDelivery-Adaptateur-FT232RL-Arduino-Adapter/dp/B01N9RZK6I/ref=sr_1_4?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=usb+serie+arduino&qid=1579109482&sr=8-4) that we connect [like this](https://lesfrerespoulain.fr/flasher-son-sonoff/)
 
-When smart plug is ready (as whown in the video), you simply have to send an HTTP request to the plug to make it switch ON or OFF.<br/>
+When smart plug is ready (as shown in the video), you simply have to send an HTTP request to the plug to make it switch ON or OFF.<br/>
 This HTTP query will be like this : http://ip_of_plug/?on=true
 
 As this, the initialisation's step will be as following :
@@ -42,3 +43,6 @@ As this, the initialisation's step will be as following :
 And that's all!<br/>
 Arduino's ino already has a functionality to detect a plug with it's lan's name.<br/>
 Query no needs token to be sniffed, etc...
+
+Interesting links :
+- [How to flash ESP8266 with Arduino IDE](https://www.fais-le-toi-meme.fr/fr/electronique/tutoriel/programmes-arduino-executes-sur-esp8266-arduino-ide)

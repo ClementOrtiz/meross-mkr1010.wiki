@@ -1,6 +1,4 @@
-The SCS (Smart Cooking System) is design into 2 pieces.
-- The handful
-- The Smart Plug
+![SCS](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SCS_schematic.png)
 
 Today, working with a Meross'plug, we need to :<br/>
 - Fully connect the plug with a smart phone app

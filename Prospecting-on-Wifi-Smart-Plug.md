@@ -33,6 +33,8 @@ To do this "hack" we'll need
 - some male-pin to solder into the plug : [like this ones](https://www.amazon.fr/ROUHO-2-54Mm-Single-Arduino-Prototype/dp/B07WLKRX1F)
 - a FTDI programmer : [like this one](https://www.amazon.fr/AZDelivery-Adaptateur-FT232RL-Arduino-Adapter/dp/B01N9RZK6I/ref=sr_1_4?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=usb+serie+arduino&qid=1579109482&sr=8-4) that we connect [like this](https://lesfrerespoulain.fr/flasher-son-sonoff/)
 
+![FTDI on SmartPlug](https://user-images.githubusercontent.com/5904370/57880182-69bf2f80-781e-11e9-8953-88599cb89155.png)
+
 When smart plug is ready (as shown in the video), you simply have to send an HTTP request to the plug to make it switch ON or OFF.<br/>
 This HTTP query will be like this : http://ip_of_plug/?on=true
 
@@ -46,3 +48,4 @@ Query no needs token to be sniffed, etc...
 
 ## Interesting links :
 - [How to flash ESP8266 with Arduino IDE](https://www.fais-le-toi-meme.fr/fr/electronique/tutoriel/programmes-arduino-executes-sur-esp8266-arduino-ide)
+- [Official Tasmota git repository](https://github.com/arendst/Tasmota)

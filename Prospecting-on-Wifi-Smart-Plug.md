@@ -25,7 +25,7 @@ This plug is based on a ESP 8266 micro-controller. It's largely used in IOT doma
 Here is a good french explaination and tutorial on [what is an ESP8266](https://f-leb.developpez.com/tutoriels/arduino/esp8266/debuter/)<br/>
 This video explains how to firstly flash the ESP 8266 and then explains all connection that you need to make it run and drive it from an outside component.
 
-![sonoff](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.planete-domotique.com%2Finterrupteur-on-off-wifi-smartswitch-sonoff.html&psig=AOvVaw1rLNkDZ94758OdAAr4TWaS&ust=1587747371158000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJjJ64OC_-gCFQAAAAAdAAAAABAF)
+![sonoff](https://cdn1.planete-domotique.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/s/o/son_basiconoff_1_1.jpg)
 
 This SONOFF plug complete all the prerequisite (The one used in video is a 10A, but exists also in 16A).
 - [Amazon](https://www.amazon.com/Sonoff-R2-Energy-Monitoring-Consumption/dp/B07LDWD1BD/ref=sr_1_11?dchild=1&keywords=sonoff+15a&qid=1586866229&sr=8-11)

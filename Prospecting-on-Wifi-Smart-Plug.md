@@ -21,9 +21,9 @@ This e-rupteur needs some prerequisites :
 I have this french youtubers in favorites and fall on a video that talk about hacking this SONOFF module :<br/>
 [https://www.youtube.com/watch?v=3aLcRPbp1As](https://www.youtube.com/watch?v=3aLcRPbp1As)
 
-This plug is based on a ESP 8266 micro-controller. It's largely used in IOT domain today.<br/> 
+This plug is based on a ESP8266 micro-controller. It's largely used in IOT domain today.<br/> 
 Here is a good french explaination and tutorial on [what is an ESP8266](https://f-leb.developpez.com/tutoriels/arduino/esp8266/debuter/)<br/>
-This video explains how to firstly flash the ESP 8266 and then explains all connection that you need to make it run and drive it from an outside component.
+This video explains how to firstly flash an open source firmware called [Tasmota](https://tasmota.github.io/docs/About/) on the ESP8266 and then explains all connections that you need to make it run and drive it from an outside component.
 
 ![sonoff](https://cdn1.planete-domotique.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/s/o/son_basiconoff_1_1.jpg)
 

@@ -21,7 +21,7 @@ This e-rupteur needs some prerequisites :
 I have this french youtubers in favorites and fall on a video that talk about hacking this SONOFF module :<br/>
 [https://www.youtube.com/watch?v=3aLcRPbp1As](https://www.youtube.com/watch?v=3aLcRPbp1As)
 
-This plug is based on a ESP8266 micro-controller. It's largely used in IOT domain today.<br/> 
+This plug is based on a [ESP8266 micro-controller](https://fr.wikipedia.org/wiki/ESP8266). It's largely used in IOT domain today.<br/> 
 Here is a good french explaination and tutorial on [what is an ESP8266](https://f-leb.developpez.com/tutoriels/arduino/esp8266/debuter/)<br/>
 This video explains how to firstly flash an open source firmware called [Tasmota](https://tasmota.github.io/docs/About/) on the ESP8266 and then explains all connections that you need to make it run and drive it from an outside component.
 
@@ -33,7 +33,7 @@ This SONOFF plug complete all the prerequisite (The one used in video is a 10A, 
 
 To do this "hack" we'll need 
 - some male-pin to solder into the plug : [like this ones](https://www.amazon.fr/ROUHO-2-54Mm-Single-Arduino-Prototype/dp/B07WLKRX1F)
-- a FTDI programmer : [like this one](https://www.amazon.fr/AZDelivery-Adaptateur-FT232RL-Arduino-Adapter/dp/B01N9RZK6I/ref=sr_1_4?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=usb+serie+arduino&qid=1579109482&sr=8-4) that we connect [like this](https://lesfrerespoulain.fr/flasher-son-sonoff/)
+- a FTDI interface : [like this one](https://www.amazon.fr/AZDelivery-Adaptateur-FT232RL-Arduino-Adapter/dp/B01N9RZK6I/ref=sr_1_4?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=usb+serie+arduino&qid=1579109482&sr=8-4) that we connect [like this](https://lesfrerespoulain.fr/flasher-son-sonoff/)
 Be aware that Sonoff pcb need to be powered with a 3.3v but computer deliver a 5v on it's USB port.<br/>
 With the previous FTDI, we can change the voltage delivred.<br/>
 ![deliveryVOltage](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/deliveryVoltage.png)

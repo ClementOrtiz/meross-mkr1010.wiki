@@ -67,3 +67,10 @@ This initialisation is started giving 3 parameters :
 - `onOff`, is the previously declared variable that contains the initial state of the plug
 - `20`, that is the number of millisecond that we wait to avoid the push button bounces
  
+### Meross plug management
+![Meross](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/codeMerossHeader.png)<br/>
+In this part, we declare needed information as :
+- List of "sniffed" informations needed to communicate with Meross'smartplug (more informations on [How to sniff Meross's frames wiki](https://github.com/ClementOrtiz/meross-mkr1010/wiki/Retrieving-Meross'-plug-frame-from-an-Ubuntu-OS))
+- `portMSS210` to contains the port on which we connect to the Meross'smartplug
+- `serverMSS210` to contains the IP address of the Meross'smartplug
+- `merossPlug` that is the object that represent the Meross'smartplug on the network and allow us to communicate with

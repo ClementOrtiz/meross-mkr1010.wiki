@@ -46,6 +46,24 @@ After the `include`s we have all global tools that we'll need to use and reuse.<
 - Globals variables used to synthetise in one place some values as "Are we in debug mode and like to print lot of information on serial port?", "How many time do we wait to try again to find the Meross'smartplug?" and "Do the app wait a user to connect to the serial port on beginning?"
 
 ### Wifi and network connection
-![wifi](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/codeAppModeHeader.png)<br/>
+![wifi](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/codeWifiHeader.png)<br/>
 Here you have to put your Wifi "name" in the `SSID` variable.<br/>
-_Let your SSID between " symbol as : `#define SECRET_SSID "My Box Wifi Name"`_
+_Let your SSID between " symbol as : `#define SECRET_SSID "My Box Wifi Name"`_<br/>
+And the same way, put your Wifi network password in the `SECRET_PASS` variable.<br/>
+
+We can see below the 2 lines of Wifi authentication, 2 others lines that declare 2 objects used to communicate through Wifi.<br/>
+- The `WifiClient` called `myClient` needed to connect to the plug.
+- The `WifiTools` called `wTools` needed to connect to the Wifi and print some network informations.
+
+### Push button management
+![button](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/codeButtonHeader.png)<br/>
+Here it's the declaration of the push button tools.<br/>
+On the 1st line, we define the pin on which the push button is connected (pin number 20 as A5 in this example).<br/>
+On the 2nd line, we declare the initial state that we supposed the plug is (false = OFF and true = ON).<br/>
+On the 3rd line, we instanciate the object that represent the push button.<br/>   
+This object will allow us to retrieve the state of the push button and launch a switch on the plug if the user push the button.<br/>
+This initialisation is started giving 3 parameters :
+- `BUTTON_PIN`, that is the number of the pin on which is connected the push button
+- `onOff`, is the previously declared variable that contains the initial state of the plug
+- `20`, that is the number of millisecond that we wait to avoid the push button bounces
+ 

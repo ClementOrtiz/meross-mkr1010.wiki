@@ -74,3 +74,30 @@ In this part, we declare needed information as :
 - `portMSS210` to contains the port on which we connect to the Meross'smartplug
 - `serverMSS210` to contains the IP address of the Meross'smartplug
 - `merossPlug` that is the object that represent the Meross'smartplug on the network and allow us to communicate with
+
+### Application mode
+![AppMode](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/codeAppModeHeader.png)<br/>
+This part talk about "Application Mode", what it is?<br/>
+As the application maybe need to firstly search for Meross' IP address and then send query to this address.<br/>
+I've decided to implement a "Mode" management. As this, the application can change it's mode when it has reach some point. Or maybe the developper itself can change the mode of the application to completly change the comportment of the application.
+To do this, the variable `appMode` is declared to contains this mode.<br/>
+This is where we define how the application start.<br/>
+Does it start by searching the IP address of the plug? <br/>
+Or does it start directly by sending query to the plug (assuming the retains plug IP is ok)? <br/>
+Or does it start in a special mode to test some feature? <br/>
+
+So in first part of this code, I've define several modes with the `define` keyword :
+- APPMODE_SEARCHING, when the app search for plug's IP address
+- APPMODE_SENDING, when the app allow user to send query to the plug
+- APPMODE_BTN_TEST, when I wanted to test the `SoftUnbouncedButton`'s library (and also an example of how to completly change the app comportment!)
+/!\ You can add other mode if you want but take care to assign an number that isn't used by an other mode !<br/>
+
+In the second part of this code, we simply have the declaration of the `appMode` variable that is initiated by the mode that will be used on application startup.<br/>
+
+### Global variables
+![GlobVar](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/codeGlobalHeader.png)<br/>
+Here I've declared variables that contains values that are used in many place (and avoid us to replace the value in many place when we'd like to change) or values that have a real impact in the application comportment.
+
+- `isDebug` allow the app to print on serial port informations about what's going on the app (for example, it print the frame that will be send to the plug and print the plug's response)
+- `waitingTime` is used to wait before trying again to find plug's IP address
+- `waitForSerial` is used to ask the app to wait that an user connects to the serial port or not

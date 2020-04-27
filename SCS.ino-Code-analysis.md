@@ -44,3 +44,8 @@ After the `include`s we have all global tools that we'll need to use and reuse.<
 - Meross' smartplug informations
 - Application's modes used by the application itself or by user if we'd like to change the comportment of the software.
 - Globals variables used to synthetise in one place some values as "Are we in debug mode and like to print lot of information on serial port?", "How many time do we wait to try again to find the Meross'smartplug?" and "Do the app wait a user to connect to the serial port on beginning?"
+
+### Wifi and network connection
+![wifi](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/codeAppModeHeader.png)<br/>
+Here you have to put your Wifi "name" in the `SSID` variable.<br/>
+_Let your SSID between " symbol as : `#define SECRET_SSID "My Box Wifi Name"`_

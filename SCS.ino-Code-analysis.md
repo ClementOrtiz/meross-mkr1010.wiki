@@ -87,9 +87,9 @@ Or does it start directly by sending query to the plug (assuming the retains plu
 Or does it start in a special mode to test some feature? <br/>
 
 So in first part of this code, I've define several modes with the `define` keyword :
-- APPMODE_SEARCHING, when the app search for plug's IP address
-- APPMODE_SENDING, when the app allow user to send query to the plug
-- APPMODE_BTN_TEST, when I wanted to test the `SoftUnbouncedButton`'s library (and also an example of how to completly change the app comportment!)
+- `APPMODE_SEARCHING`, when the app search for plug's IP address
+- `APPMODE_SENDING`, when the app allow user to send query to the plug
+- `APPMODE_BTN_TEST`, when I wanted to test the `SoftUnbouncedButton`'s library (and also an example of how to completly change the app comportment!)
 /!\ You can add other mode if you want but take care to assign an number that isn't used by an other mode !<br/>
 
 In the second part of this code, we simply have the declaration of the `appMode` variable that is initiated by the mode that will be used on application startup.<br/>
@@ -101,3 +101,9 @@ Here I've declared variables that contains values that are used in many place (a
 - `isDebug` allow the app to print on serial port informations about what's going on the app (for example, it print the frame that will be send to the plug and print the plug's response)
 - `waitingTime` is used to wait before trying again to find plug's IP address
 - `waitForSerial` is used to ask the app to wait that an user connects to the serial port or not
+
+----------------------------------------------------
+# Main Algorithm
+## Sequence Diagram
+![SeqDiag](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SequenceDiagram.png)<br/>
+You maybe can see it more clearly by clicking [here](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SequenceDiagram.png)

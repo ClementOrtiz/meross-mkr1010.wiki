@@ -107,3 +107,19 @@ Here I've declared variables that contains values that are used in many place (a
 ## Sequence Diagram
 ![SeqDiag](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SequenceDiagram.png)<br/>
 You maybe can see it more clearly by clicking [here](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SequenceDiagram.png)
+
+Here we can have a quick view on what the application is doing.<br/>
+- Initialisation of all globals variables and hardcoded values (creation of WifiTools, WifiInterrupt and SoftUnbouncedPushButton objects)
+
+- Starting Setup
+- Initialisation of Push button pin
+- Initialisation of Serial port
+- Connection to Wifi as define by the globals variables while connection is not successful
+- when Wifi connection is success, print Wifi network informations
+
+- Starting Loop
+- Reading `appMode` variable to switch the application mode
+- if `Searching`, ask WifiTools to find the plug IP
+- if `Sending`
+- read push button state via SoftUnbouncedPushButton library
+- if button pushed, send a query to the plug via WifiInterrupt library

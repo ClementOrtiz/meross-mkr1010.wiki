@@ -105,6 +105,7 @@ Here I've declared variables that contains values that are used in many place (a
 ----------------------------------------------------
 # Main Algorithm
 ## Sequence Diagram
+More informations about sequence diagram can be found on [Wikipedia](https://fr.wikipedia.org/wiki/Diagramme_de_s%C3%A9quence)<br/>
 ![SeqDiag](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SequenceDiagram.png)<br/>
 You maybe can see it more clearly by clicking [here](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SequenceDiagram.png)
 
@@ -121,6 +122,9 @@ Here we can have a quick view on the relations between each objects.<br/>
 - if `Sending`
 - read push button state via SoftUnbouncedPushButton library
 - if button pushed, send a query to the plug via WifiInterrupt library
+
+## Activity Diagram
+More informations about activity diagram can be found on [Wikipedia](https://fr.wikipedia.org/wiki/Diagramme_d%27activit%C3%A9)
 
 ![actDiag](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/ActivityDiagram.png)<br/>
 Here we have an other view on what's going on the application.<br/>

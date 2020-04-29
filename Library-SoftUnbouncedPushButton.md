@@ -51,7 +51,15 @@ When the button is pushed... you'll still read the same value (`false` in our ex
 But when the button is released, you'll read `true` till the button is pushed and released an other time.<br/>
 As this, the readed value switch only when the user push and release the button.
 
-What do you need in your source?
+What do you need in your source?<br/>
+_In global part :_
 > #define BUTTON_PIN 20                  // define your Button pin number<br/>
 boolean onOff = false;                 // Store the plug state (false = OFF by default)<br/>
-SoftUnbouncedButton button(BUTTON_PIN, onOff, 20); // instanciate the button object on pin 20=>A5, starting in OFF state, waiting 20ms before read<br/>
+SoftUnbouncedButton button(BUTTON_PIN, onOff, 20); // instanciate the button <br/>
+
+_In Setup() function :_
+> pinMode( BUTTON_PIN, INPUT ); // define that the button's pin is an input
+
+_In Loop() function :_
+> button.getUnbouncedState(); // To retrieve the hardware state<br/>
+button.getSwitchState(); // To retrieve the "logical" state (switching as explains before)

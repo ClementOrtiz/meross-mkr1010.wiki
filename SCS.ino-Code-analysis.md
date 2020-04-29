@@ -108,7 +108,7 @@ Here I've declared variables that contains values that are used in many place (a
 ![SeqDiag](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SequenceDiagram.png)<br/>
 You maybe can see it more clearly by clicking [here](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SequenceDiagram.png)
 
-Here we can have a quick view on what the application is doing.<br/>
+Here we can have a quick view on the relations between each objects.<br/>
 - Initialisation of all globals variables and hardcoded values (creation of WifiTools, WifiInterrupt and SoftUnbouncedPushButton objects)
 
 - Starting Setup
@@ -123,3 +123,6 @@ Here we can have a quick view on what the application is doing.<br/>
 - if `Sending`
 - read push button state via SoftUnbouncedPushButton library
 - if button pushed, send a query to the plug via WifiInterrupt library
+
+![actDiag](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/ActivityDiagram.png)<br/>
+Here we have an other view on what's going on the application.<br/>

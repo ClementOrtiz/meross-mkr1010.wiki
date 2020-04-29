@@ -110,13 +110,11 @@ You maybe can see it more clearly by clicking [here](https://github.com/ClementO
 
 Here we can have a quick view on the relations between each objects.<br/>
 - Initialisation of all globals variables and hardcoded values (creation of WifiTools, WifiInterrupt and SoftUnbouncedPushButton objects)
-
 - Starting Setup
 - Initialisation of Push button pin
 - Initialisation of Serial port
 - Connection to Wifi as define by the globals variables while connection is not successful
 - when Wifi connection is success, print Wifi network informations
-
 - Starting Loop
 - Reading `appMode` variable to switch the application mode
 - if `Searching`, ask WifiTools to find the plug IP

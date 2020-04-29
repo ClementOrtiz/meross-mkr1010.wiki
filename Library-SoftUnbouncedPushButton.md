@@ -1,7 +1,7 @@
 This library was made to manage the unbouncing of push buttons.<br/>
 
 This push button is needed in the SCS.ino application to send ON or OFF query to the smart plug following this wiring :<br/>
-![wiring](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/breadboardSC.png)
+![wiring](https://github.com/ClementOrtiz/meross-mkr1010/raw/master/docs/pictures/boutonSchemaSansCondo.png?raw=true)
 
 More informations about "why a button bounced?" on this following [wiki](https://github.com/ClementOrtiz/meross-mkr1010/wiki/Study-of-unbounced-treatment-for-sending-button).<br/>
 

@@ -107,6 +107,7 @@ Here I've declared variables that contains values that are used in many place (a
 ## Sequence Diagram
 More informations about sequence diagram can be found on [Wikipedia](https://fr.wikipedia.org/wiki/Diagramme_de_s%C3%A9quence)<br/>
 ![SeqDiag](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SequenceDiagram.png)<br/>
+Diagram realise with [StarUML](http://staruml.io/)<br/>
 You maybe can see it more clearly by clicking [here](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SequenceDiagram.png)
 
 Here we can have a quick view on the relations between each objects.<br/>
@@ -127,4 +128,6 @@ Here we can have a quick view on the relations between each objects.<br/>
 More informations about activity diagram can be found on [Wikipedia](https://fr.wikipedia.org/wiki/Diagramme_d%27activit%C3%A9)
 
 ![actDiag](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/ActivityDiagram.png)<br/>
+Diagram realise with [StarUML](http://staruml.io/)<br/>
+
 Here we have an other view on what's going on the application.<br/>

@@ -63,3 +63,11 @@ _In Setup() function :_
 _In Loop() function :_
 > button.getUnbouncedState(); // To retrieve the hardware state<br/>
 button.getSwitchState(); // To retrieve the "logical" state (switching as explains before)
+
+
+## How does it work ... inside!
+Main work is on the `getUnbouncedState()`<br/>
+This is this function that waits for an electrical front and launch a timer till the polling interval is reach.<br/> 
+When polling interval is reached, if the button state still changed, it return the new value.<br/>
+When polling interval isn't reached, the function still return the old value.<br/>
+As this, this function **isn't blocking the code** waiting that timer reached the polling interval.<br/>

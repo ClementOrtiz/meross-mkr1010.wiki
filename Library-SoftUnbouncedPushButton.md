@@ -52,6 +52,6 @@ But when the button is released, you'll read `true` till the button is pushed an
 As this, the readed value switch only when the user push and release the button.
 
 What do you need in your source?
-> #define BUTTON_PIN 20                  // Button pin number
-boolean onOff = false;                 // Store the plug state (false = OFF by default)
-SoftUnbouncedButton button(BUTTON_PIN, onOff, 20); // SoftUnbouncedButton on pin20=>A5, starting in OFF state, waiting 20ms before read
+> #define BUTTON_PIN 20                  // define your Button pin number<br/>
+boolean onOff = false;                 // Store the plug state (false = OFF by default)<br/>
+SoftUnbouncedButton button(BUTTON_PIN, onOff, 20); // instanciate the button object on pin 20=>A5, starting in OFF state, waiting 20ms before read<br/>

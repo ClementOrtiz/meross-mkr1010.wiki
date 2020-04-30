@@ -72,3 +72,5 @@ When polling interval is reached, if the button state still changed, it return t
 When polling interval isn't reached, the function still return the old value.<br/>
 As this, this function **isn't blocking the code** waiting that timer reached the polling interval.<br/>
 ![poll](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/pollingInterval.png)<br/>
+
+![gus](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/getUnboucedState.png)

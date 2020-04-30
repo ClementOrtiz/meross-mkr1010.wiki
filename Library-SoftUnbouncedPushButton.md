@@ -74,3 +74,9 @@ As this, this function **isn't blocking the code** waiting that timer reached th
 ![poll](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/pollingInterval.png)<br/>
 
 ![gus](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/getUnboucedState.png)
+
+Now that we have a clear information about button's changed status, we can add an advanced feature that switch a logical state when user push down and release the button.<br/>
+To do this, I've added a function called `getSwitchState()`, initialised by default with `false` value (but can be changed with the rigth constructor). <br/>
+Each time user push down and up the button, this value switch from `false` to `true` and reversly.<br/>
+
+![gss](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/getSwitchState.png)

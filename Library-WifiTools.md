@@ -19,3 +19,7 @@ Make it launch on every loop of the `loop()` part of your `.ino` file.<br/>
 A counter is increased to realise the checkup every 1000 loop.<br/>
 At this point, the function verify the connection status and relaunch it if the connection is down.
 
+## hostByName()
+This function is a simple repeat of the `hostByName()` function of the `WiFi` library.<br/>
+I've add some tricks to know if the IP was found or not, and some text print on serial if asked.
+

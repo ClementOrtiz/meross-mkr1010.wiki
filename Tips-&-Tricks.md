@@ -3,7 +3,7 @@ Here we'll find some "Questions and Anwsers" about various subjects.
 ## Kicad
 ### Libraries
 
-### Personnalised Clearance around holes
+### Custom Clearance around holes
 
 ## Arduino & Development
 ### Arduino-cli
@@ -13,3 +13,8 @@ Here we'll find some "Questions and Anwsers" about various subjects.
 ### Using Atom
 - Plugin's
 
+### Arduino MKR Wifi 1010 doesn't have EEPROM
+see FlashStorage lib
+
+### e-rupteur : Does Tasmota fit all our needs?
+- EsayESP, NodeMCU and others?

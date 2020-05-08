@@ -5,9 +5,11 @@ Here we'll find some "Questions and Anwsers" about various subjects.
 I have had a problem importing Regis's PCB projet on KiCad.<br/>
 Schematics was correctly imported, but KiCad print a large error message when i wanted to see the association between schematics component and its footprint.<br/>
 In fact, i've tryed so many thing that I think that I have corrupt a configuration file : `fp-lib-table`<br/>
-This file lists all needed libraries for the current projet.<br/>
+This file lists all needed libraries for the current projet and associate aliases.<br/>
 Placed in `~/.config/kicad` path it will appear in "Global Libraries" in FootPrint libraries management.<br/>
+![fpG](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/FootPrintLibrary.png)<br/>
 Placed in "project folder" path it will appear in "Project Specific Libraries" in FootPrint libraries management.<br/>
+![fps](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/FootPrintLibrarySpecific.png)
 
 Mine was corrupted (I think i've tryed to download it on Internet and retrieve a none compliante file),<br/>
 **The simpliest solution to solve it, was to retrieve Regis'one that was on his computer.**<br/>

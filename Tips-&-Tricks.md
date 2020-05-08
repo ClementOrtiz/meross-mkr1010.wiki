@@ -59,7 +59,7 @@ As this, when I'm coding, I've just to launch thoses scripts to ensure that ever
 
 Compile and upload script :
 > #!/bin/bash<br/>
-# $1 => folder & filename<br/><br/>
+#$1 => folder & filename<br/><br/>
 filenameext=$(basename -- "$1")<br/>
 directory=$(dirname "$1")<br/>
 filename="${filenameext%.*}"<br/><br/>

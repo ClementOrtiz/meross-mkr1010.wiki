@@ -6,8 +6,8 @@ I have had a problem importing Regis's PCB projet on KiCad.<br/>
 Schematics was correctly imported, but KiCad print a large error message when i wanted to see the association between schematics component and its footprint.<br/>
 In fact, i've tryed so many thing that I think that I have corrupt a configuration file : `fp-lib-table`<br/>
 This file lists all needed libraries for the current projet.<br/>
-Placed in `~/kicad` path it will appear in "Global import" in FootPrint libraries management.<br/>
-Placed in "project folder" path it will appear in "Local import" in FootPrint libraries management.<br/>
+Placed in `~/.config/kicad` path it will appear in "Global Libraries" in FootPrint libraries management.<br/>
+Placed in "project folder" path it will appear in "Project Specific Libraries" in FootPrint libraries management.<br/>
 
 Mine was corrupted (I think i've tryed to download it on Internet and retrieve a none compliante file),<br/>
 **The simpliest solution to solve it, was to retrieve Regis'one that was on his computer.**<br/>
@@ -21,12 +21,17 @@ Clearance can be parametrised when you create a mass plan.<br/>
 So i've made several mass plan with there own clearance.<br/>
 -> It works, but have some inconvenients :
 - The circle around holes was sometimes "home made" so wasn't really a "circle".
-- The complexity of having different clearance made me create a lot of mass plan and it was graphically unreadable!
+- The complexity of having different clearance made me create a lot of mass plan and it was graphically unreadable!<br/>
+![Unr](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/massPlanUnreadable.png)
 
 So went an other idea.<br/>
 On component themself, you can parametrised clearance around the total footprint or just around a simple pad.<br/>
 So I've created a footprint that is just a simple pad.<br/>
-Placing this pad in the center of each holes, I was able to set a specific clearance around each holes
+Placing this pad in the center of each holes, I was able to set a specific clearance around each holes.<br/>
+![rea](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/massPlanReadable.png)<br/>
+
+To do it, rigth click on the added footprint, then "Edit" :<br/>
+![clea](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/CustomClearance.png)
 
 
 
@@ -70,11 +75,17 @@ mv $filenameext.arduino.samd.mkrwifi1010.elf $filename.arduino.samd.mkrwifi1010.
 cd ..<br/>
 ~/git/arduino-cli/bin/arduino-cli upload -p /dev/ttyACM0 --fqbn arduino:samd:mkrwifi1010 $filename<br/>
 
+And.... as we see how to create aliases... you may want to create an alias for quickly access to this scripts with an alias !
+
 ### Using Atom
 After searching for a light and efficient IDE, I've found `Atom`.<br/>
 It allow syntax coloration, auto-completions and so on.<br/>
 
-Also a good point on this "IDE" was that it allow a full customisation by installing plugins
+Also a good point on this "IDE" was that it allow a full customisation by installing plugins.
+
+With thoses plugins, you can install one that allows you to create internal command... and create a "compile" and "upload" command. Then with an other plugin... create a custom toolbar to have a quick access to thoses command.
+
+I've tryed it but don't succed... An internal error occured each time I called the command... to be continued...!
 
 ### Arduino MKR Wifi 1010 doesn't have EEPROM
 see FlashStorage lib

@@ -21,6 +21,7 @@ _________________________________________
 #### **Firstly** we'll need to know our network parameters.
 On a terminal, launch an `ifconfig`.<br/>
 ![ifconfig command](https://i.ibb.co/c8QZd7d/ifconfig.png)
+_Figure 1 : ifconfig_
 
 We can read this informations as this :
 - Chapters : Here we see 2 chapters : One titled **enp0s3** and an other titled **lo**, this is what we call the "Interface name"

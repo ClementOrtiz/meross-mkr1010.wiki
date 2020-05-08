@@ -62,9 +62,14 @@ In my personnal used, I've made 2 bash scripts that launch arduino-cli command :
 - One to simply compile as i can see if there some syntaxics errors.
 - An other to compile and upload.
 
-As this, when I'm coding, I've just to launch thoses scripts to ensure that everythings is ok.
+As this, when I'm coding, I've just to launch thoses scripts to ensure that everythings is ok.<br/>
 
-Compile and upload script :
+Also I found a little bug in arduino-cli...<br/>
+When we launch a compile, it generate files with the name of the .ino file... full name with extension.<br/>
+But when we launch the upload command... it search for a file named like the .ino file, but **without** the extension..!<br/>
+So between compile and upload... we need to remove the ".ino" that is writen in the generated files.<br/>
+
+This script of compile and upload, launch the compile, then remove the ".ino" and launch the upload :
 > #!/bin/bash<br/>
 #$1 => folder & filename<br/><br/>
 filenameext=$(basename -- "$1")<br/>
@@ -77,6 +82,11 @@ mv $filenameext.arduino.samd.mkrwifi1010.elf $filename.arduino.samd.mkrwifi1010.
 cd ..<br/>
 ~/git/arduino-cli/bin/arduino-cli upload -p /dev/ttyACM0 --fqbn arduino:samd:mkrwifi1010 $filename<br/>
 
+To launch this script in a terminal, you'll call it like this : `sh ./scriptName.sh fullPathOfInoFile`
+where :
+- `scriptName` is the name of the script that you have created.
+- `fullPathOfInoFile` is the path to the .ino file that you need to compile and upload.
+
 And.... as we see how to create aliases... you may want to create an alias for quickly access to this scripts with an alias !
 
 ### Using Atom
@@ -85,12 +95,36 @@ It allow syntax coloration, auto-completions and so on.<br/>
 
 Also a good point on this "IDE" was that it allow a full customisation by installing plugins.
 
-With thoses plugins, you can install one that allows you to create internal command... and create a "compile" and "upload" command. Then with an other plugin... create a custom toolbar to have a quick access to thoses command.
+With thoses plugins, you can install one that allows you to create internal command... and create a "compile" and "upload" command. Then with an other plugin... create a custom toolbar to have a quick access to thoses commands.
 
-I've tryed it but don't succed... An internal error occured each time I called the command... to be continued...!
+I've tryed it but don't succeed... An internal error occured each time I called the command... to be continued...!
 
 ### Arduino MKR Wifi 1010 doesn't have EEPROM
-see FlashStorage lib
+SCS project need to store information like SSID and SECRET_PASSWORD of the Wifi network but also the IP address of the smart plug.
+As MKR 1010 doesn't have EEPROM, current SCS.ino file store localy thoses informations.<br/>
+But it's not a good solution because you need to have the source code to modify it, then compile and upload each time you need to change your Wifi network or each time that smart plug change it's IP.
+
+It seems that there's a Library that allow programm to store information directly to the flash memory.<br/>
+=> Official repository of [https://github.com/cmaglie/FlashStorage](FlashStorage Library)
+
+I haven't tested it yet, but it seems to work on MKR Wifi 1010.<br/>
+Please read carefully readme explaination of the limitation and danger that introduce this library.<br/>
+
 
 ### e-rupteur : Does Tasmota fit all our needs?
-- EsayESP, NodeMCU and others?
+Today, Regis like to change the smart plug for a Sonoff one.<br/>
+This smart plug is on a ESP8266 cpu and allows to flash firmware to install an OpenSource one.<br/>
+In [prospecting Wifi smart plug wiki](https://github.com/ClementOrtiz/meross-mkr1010/wiki/Prospecting-on-Wifi-Smart-Plug) I propose the Sonoff plug and explain what a Youtube tutorial suggests to do.<br/>
+
+The main goal is to modify an existing firmware to add some features attached to SCS project. (as getting an order on iterative length of warm and manage the ON and OFF as standalone)
+
+So I've donwloaded Tasmota firmware sources and have a quick look.<br/>
+On first view, It seems that ... it's quite little complicated to find a place where we can introduce custom code...
+
+So that why this opened question : Does Tasmota fit all our needs?<br/>
+Today, there's some other firmware that are maybe more simple to customise?<br/>
+
+Here a a non-exhaustive list of firmware that I've found/heard :
+- [ESPEasy](https://github.com/letscontrolit/ESPEasy)
+- [NodeMCU](https://www.nodemcu.com/index_en.html)
+- [Espressif - ESP8266_AT](https://github.com/espressif/ESP8266_AT)

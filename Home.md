@@ -12,3 +12,4 @@
 - [Library WifiInterrupt](https://github.com/ClementOrtiz/meross-mkr1010/wiki/Library-WifiInterrupt)
 - [Prospecting on Wifi Smart Plug](https://github.com/ClementOrtiz/meross-mkr1010/wiki/Prospecting-on-Wifi-Smart-Plug)
 - [Journaling Arduino's Serial Port informations](https://github.com/ClementOrtiz/meross-mkr1010/wiki/Journaling-Arduino's-Serial-Port-informations)
+- [Tips & Tricks](https://github.com/ClementOrtiz/meross-mkr1010/wiki/Tips-&-Tricks)

@@ -20,7 +20,7 @@ _________________________________________
 ### Define what's the plug IP
 #### **Firstly** we'll need to know our network parameters.
 On a terminal, launch an `ifconfig`.<br/>
-![ifconfig command](https://i.ibb.co/c8QZd7d/ifconfig.png)
+![ifconfig command](https://i.ibb.co/c8QZd7d/ifconfig.png)<br/>
 _Figure 1 : ifconfig_
 
 We can read this informations as this :
@@ -65,9 +65,11 @@ Where `192.168.1.0/24` decomposed as follow :
 _Reminder : the mask represent the range of IP allowed in the network._
 
 ![nmapGrep](https://i.ibb.co/3RvrHXF/nmapGrep.png)<br/>
+_Figure 2 : nmap with grep_<br/>
 One line must appear, <br/>
 if not, launch this same command without `grep` : `sudo nmap -sn 192.168.1.0/24`<br/>
 ![nmapSolo](https://i.ibb.co/7K55CF4/nmapSolo.png)<br/>
+_Figure 3 : nmap without grep_<br/>
 Then search for a line where "Meross" appears. In front of this line, you'll see the plug IP (in my example : 192.168.1.11)
 
 _Note your plug's IP!_
@@ -80,16 +82,18 @@ _Note your plug's IP!_
 
 ### Quick overview of MITM (Man In The Middle) attack in our environment:<br/>
 ![prisepc](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/schemaPcPrise.png?raw=true)<br/>
+_Figure 4 : connection schematics with computer_<br/>
 > As we see in this figure, Meross plug is connected directly to the box. It's the `Original connection`<br/>
 If a new computer enter in the network (called B), it'll connect directly too.<br/> 
 
 > There is 2 ways that the Meross app connect to the plug<br/>
 > * By the internet, this way, the message to switch ON or OFF the plug is encrypted and can't be read.<br/>
 ![TelInternet](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SchemaTelInternet.png?raw=true)<br/>
+_Figure 5 : connection schematics with cell phone_<br/>
 
 > * By the local network, this way the message is sent directly to the plug and is not encrypted and can be read.<br/>
-![TelLan](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SchemaTelLan.png?raw=true)
-
+![TelLan](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SchemaTelLan.png?raw=true)<br/>
+_Figure 6 : connection schematics on network_<br/>
 
 > Hint : `Broadcasted messages `are messages that are send to everyone on the network. They're frequently used when a computer enter in a network as "Hello everyone, I'm new to this network and i'd like an ip address?! Who is the DHCP server please?!"<br/>
 An other service is used in this way **called ARP**. It means this message "Hello everyone! Juste remember that my physical addresse (MAC) is XX:XX:XX:XX and I'm at IP : XXX.XXX.XXX.XXX/ If someone what to talk to me... I feel alone..."<br/>
@@ -98,7 +102,8 @@ This is this message that we'll use to hack the box and the Meross' plug.<br/>
 ### What's going on during MITM attack?<br/>
 **The computer** will **send ARP** query to **Meross' plug**, tailling that **he is the box**. As this, when plug search for box's IP, it's the computer's IP that will be retrieve.<br/>
 And so on with the Box, as this when box will search to respond to the plug, it's the computer's IP that will be retrieve.<br/>
-![ARP](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/MitmAttack.png?raw=true)
+![ARP](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/MitmAttack.png?raw=true)<br/>
+_Figure 7 : ARP schematics_<br/>
 
 Chronologically, when the Meross' app on phone send a switch command to the plug :
 - Frame goes to box
@@ -110,7 +115,8 @@ Chronologically, when the Meross' app on phone send a switch command to the plug
 - Box relay to Meross' app
 
 _In this schema, the response is not visible to keep it more readable._<br/>
-![mitm](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SchemaMitm.png?raw=true) 
+![mitm](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/SchemaMitm.png?raw=true) <br/>
+_Figure 8 : Man In The Middle schematics_<br/>
 
 --------------------------------------
 ### How to do this?
@@ -150,7 +156,7 @@ And don't forget to click `Add to Target 1`
 
 
 
-![Launch Attack](https://www.securitynewspaper.com/snews-up/2018/12/05-4.png)
+![Launch Attack](https://www.securitynewspaper.com/snews-up/2018/12/05-4.png)<br/>
 ![Launch](https://www.securitynewspaper.com/snews-up/2018/12/06-3-1024x576.png)<br/>
 Launch attack
 
@@ -164,13 +170,15 @@ In a first time, I propose to make a dry run without recording to be sure that w
 In a new terminal, run `sudo tcpdump -nn -A -s 0 dst XXX.XXX.XXX.XXX and port 80`<br/>
 Where `XXX.XXX.XXX.XXX` is your Meross' plug IP.
 ![tdsf](https://i.ibb.co/BZPtTW6/tcp-Dump-Sans-Fichier.png)<br/>
+_Figure 9 : tcpdump without writing in file_<br/>
 Then hit `CTRL+C`to end the capture.
 
 
 Once you launch this command, take your phone's Meross app, activate and desactivate your plug. You should see lines appearing on your terminal.
 
 This time we'll record the frames by launching `sudo tcpdump -nn -A -s 0 -w yourFileName.pcap dst XXX.XXX.XXX.XXX and port 80`
-![tcf](https://i.ibb.co/F01qvCF/tcp-Dump-Avec-Fichier.png)
+![tcf](https://i.ibb.co/F01qvCF/tcp-Dump-Avec-Fichier.png)<br/>
+_Figure 10 : tcpdump writing in file_<br/>
 
 Now we have recorded frames in the given file, we can do frame inspection!
 
@@ -179,7 +187,7 @@ Search for your recorded file and open it with your favorite text editor.
 
 Firstly, search for the word "messageId" (it's a keyword in Meross' message).
 Your cursor will be positionned at the line that contains the text that we'd like to retrieve.<br/>
-![search](https://zupimages.net/up/20/14/2uby.png)
+![search](https://zupimages.net/up/20/14/2uby.png)<br/>
 
 Copy this line to a new fresh text file, you would have something like this : <br/>
 (I've formatted it with an [online formatter](https://jsonformatter.curiousconcept.com/) to be more readable)<br/>

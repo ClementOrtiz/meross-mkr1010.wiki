@@ -32,11 +32,49 @@ Placing this pad in the center of each holes, I was able to set a specific clear
 
 ## Arduino & Development
 ### Arduino-cli
-- How to make it accessible from anywhere in cli
-- Some script to build and upload easily
+Arduino-cli is a commandline programm that allows you to compile and upload your sketches to you Arduino's board.<br/>
+It's a convenient way when you want to use an other IDE that the Arduino IDE.<br/>
+
+To install it, I let you follow the "readme" in the [official repository](https://github.com/arduino/arduino-cli).<br/>
+After following this guide, you'll have the arduino-cli installed but need to call full path arduino-cli each time you want to use it. So we'll make a trick that allow us to call it as a global program without writing each time the full path.<br/>
+
+You need to edit `~/.bashrc` file.<br/>
+Scroll down and you'll find an `alias` part.<br/>
+At this place, you'll add the following line :<br/>
+`alias arduino-cli="pathToTheApplication"` and of course replace "pathToTheApplication" with the path of your arduino-cli installation.<br/>
+Save and close your edit.<br/>
+
+We have created an alias, but this file is only loaded on Ubuntu login... so it won't be effective after saved it up.<br/>
+To made the alias work rigth now, we need to say to Ubuntu to reload the file. To do it, launch this command line :<br/>
+`source ~/.bashrc`
+
+Now the new alias is loaded and you can execute Arduino-cli simply by writing `arduino-cli` (without full path) in your terminal.<br/>
+
+Ok now we have an easy access to Arduino-cli... but compiling a sketch require a loooong command-line that is not really intuitive.<br/>
+In my personnal used, I've made 2 bash scripts that launch arduino-cli command :
+- One to simply compile as i can see if there some syntaxics errors.
+- An other to compile and upload.
+
+As this, when I'm coding, I've just to launch thoses scripts to ensure that everythings is ok.
+
+Compile and upload script :
+> #!/bin/bash<br/>
+# $1 => folder & filename<br/><br/>
+filenameext=$(basename -- "$1")<br/>
+directory=$(dirname "$1")<br/>
+filename="${filenameext%.*}"<br/><br/>
+cd $directory<br/>
+~/git/arduino-cli/bin/arduino-cli compile --fqbn arduino:samd:mkrwifi1010 $filenameext<br/><br/>
+mv $filenameext.arduino.samd.mkrwifi1010.bin $filename.arduino.samd.mkrwifi1010.bin<br/>
+mv $filenameext.arduino.samd.mkrwifi1010.elf $filename.arduino.samd.mkrwifi1010.elf<br/>
+cd ..<br/>
+~/git/arduino-cli/bin/arduino-cli upload -p /dev/ttyACM0 --fqbn arduino:samd:mkrwifi1010 $filename<br/>
 
 ### Using Atom
-- Plugin's
+After searching for a light and efficient IDE, I've found `Atom`.<br/>
+It allow syntax coloration, auto-completions and so on.<br/>
+
+Also a good point on this "IDE" was that it allow a full customisation by installing plugins
 
 ### Arduino MKR Wifi 1010 doesn't have EEPROM
 see FlashStorage lib

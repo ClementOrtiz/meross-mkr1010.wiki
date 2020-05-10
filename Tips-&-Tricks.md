@@ -8,8 +8,10 @@ In fact, i've tryed so many thing that I think that I have corrupt a configurati
 This file lists all needed libraries for the current projet and associate aliases.<br/>
 Placed in `~/.config/kicad` path it will appear in "Global Libraries" in FootPrint libraries management.<br/>
 ![fpG](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/FootPrintLibrary.png)<br/>
+_Figure 1 : Global footprint library_<br/><br/>
 Placed in "project folder" path it will appear in "Project Specific Libraries" in FootPrint libraries management.<br/>
-![fps](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/FootPrintLibrarySpecific.png)
+![fps](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/FootPrintLibrarySpecific.png)<br/>
+_Figure 2 : Specific footprint library_
 
 Mine was corrupted (I think i've tryed to download it on Internet and retrieve a none compliante file),<br/>
 **The simpliest solution to solve it, was to retrieve Regis'one that was on his computer.**<br/>
@@ -24,21 +26,25 @@ So i've made several mass plan with there own clearance.<br/>
 -> It works, but have some inconvenients :
 - The circle around holes was sometimes "home made" so wasn't really a "circle".
 - The complexity of having different clearance made me create a lot of mass plan and it was graphically unreadable!<br/>
-![Unr](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/massPlanUnreadable.png)
+![Unr](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/massPlanUnreadable.png)<br/>
+_Figure 3 : Unreadable mass plan_
 
 So went an other idea.<br/>
 On component themself, you can parametrised clearance around the total footprint or just around a simple pad.<br/>
 So I've created a footprint that is just a simple pad.<br/>
 Placing this pad in the center of each holes, I was able to set a specific clearance around each holes.<br/>
 ![rea](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/massPlanReadable.png)<br/>
+_Figure 4 : Readable mass plan via "special footprint"_
 
 To do it, rigth click on the added footprint, then "Edit" :<br/>
-![clea](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/CustomClearance.png)
+![clea](https://github.com/ClementOrtiz/meross-mkr1010/blob/master/docs/pictures/CustomClearance.png)<br/>
+_Figure 5 : Custom clearance_
 
 
 
 ## Arduino & Development
 ### Arduino-cli
+![ard](https://hackster.imgix.net/uploads/attachments/1098631/_KO62pz7JJb.blob?auto=compress%2Cformat&w=900&h=675&fit=min)
 Arduino-cli is a commandline programm that allows you to compile and upload your sketches to you Arduino's board.<br/>
 It's a convenient way when you want to use an other IDE that the Arduino IDE.<br/>
 

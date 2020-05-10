@@ -90,6 +90,7 @@ where :
 And.... as we see how to create aliases... you may want to create an alias for quickly access to this scripts with an alias !
 
 ### Using Atom
+![atom](http://www.developpez.com/public/images/news/atom-IDE0.png)
 After searching for a light and efficient IDE, I've found `Atom`.<br/>
 It allow syntax coloration, auto-completions and so on.<br/>
 

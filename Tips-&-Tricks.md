@@ -112,7 +112,7 @@ As MKR 1010 doesn't have EEPROM, current SCS.ino file store localy thoses inform
 But it's not a good solution because you need to have the source code to modify it, then compile and upload each time you need to change your Wifi network or each time that smart plug change it's IP.
 
 It seems that there's a Library that allow programm to store information directly to the flash memory.<br/>
-=> Official repository of [https://github.com/cmaglie/FlashStorage](FlashStorage Library)
+=> Official repository of [FlashStorage Library](https://github.com/cmaglie/FlashStorage)
 
 I haven't tested it yet, but it seems to work on MKR Wifi 1010.<br/>
 Please read carefully readme explaination of the limitation and danger that introduce this library.<br/>

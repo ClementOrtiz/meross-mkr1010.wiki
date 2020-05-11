@@ -9,7 +9,7 @@ _____________________________________________________
 # Studying
 ## Used language
 I think I'll prefer Java language for thoses bests reasons :
-- It is cross plateform as you have a JVM
+- It is cross plateform as you have a JVM ([Java Virtual Machine](https://fr.wikipedia.org/wiki/Machine_virtuelle_Java))
 - It is a high level programming 
 - Easy to find lib's that allow Serial Port communication
 - I've got skill in this language!

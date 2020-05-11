@@ -41,4 +41,5 @@ By empiric testing, i found that a 20ms is enougth for my button, it can be adap
 
 ## Conclusion
 As SCS project need to be as physically little as possible,<br/>
-Software solution seems to be the best solution to avoid surcharging PCB with unneeded componant.
+Software solution seems to be the best solution to avoid surcharging PCB with unneeded componant.<br/>
+You can find this implementation in [library SoftUnbouncedPushButton](https://github.com/ClementOrtiz/meross-mkr1010/wiki/Library-SoftUnbouncedPushButton)
